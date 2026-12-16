@@ -1,0 +1,1162 @@
+{
+ "crawledAt": "2026-12-16T11:30:31.974Z",
+ "durationMs": 62442,
+ "partialQuarter": "Q4 26",
+ "sources": {
+  "openalex": {
+   "label": "OpenAlex research papers",
+   "ok": false,
+   "errors": 6,
+   "lastError": "429 Too Many Requests"
+  },
+  "hn": {
+   "label": "Hacker News stories",
+   "ok": true,
+   "errors": 0
+  },
+  "adzuna": {
+   "label": "Adzuna job postings (IN, last 90 days)",
+   "ok": true,
+   "errors": 0,
+   "skipped": null
+  }
+ },
+ "clusters": {
+  "k-aiqa": {
+   "research": [
+    68,
+    185,
+    109,
+    89,
+    200,
+    424,
+    408,
+    356,
+    317
+   ],
+   "community": [
+    2,
+    1,
+    5,
+    3,
+    4,
+    8,
+    3,
+    3,
+    4
+   ],
+   "postings": {
+    "count": 263,
+    "samples": [
+     {
+      "title": "Conversation Quality Analyst",
+      "company": "Bolna AI",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-12T22:24:58Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About Bolna Bolna is Voice AI infrastructure built for India - and now for the world. We help businesses deploy intelligent voice agents that can call, converse, and convert in any language, at scale. From collections to customer support to sales, our agents handle millions of conversations so humans don’t have to. We’re a YC F25 company, backed by General Catalyst, with 1,050 paying customers and growing fast. Our team of ~25 is based in Bengaluru. The Role Every voice AI agent Bolna deploys m…",
+      "url": "https://www.adzuna.in/details/5963469231?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "conversation quality analyst"
+     },
+     {
+      "title": "FBS Agile Dev Team Member I",
+      "company": "Capgemini",
+      "location": "India",
+      "created": "2026-11-23T16:56:09Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Required Branch(es) of study Programming: Python, SQL, Java, Object-Oriented Programming Generative AI: LLMs, Prompt Engineering, LLM API Integration, Open-Source LLMs RAG and LLM Applications: RAG, Custom Python RAG Pipelines, Document Processing, Text Chunking, Embeddings, Semantic Search, Context Retrieval LLM Evaluation and Automation: RAG Evaluation, Retrieval and Response Evaluation, Quality Assessment, AI Automation, Code Transformation, AI Validation and Auto-Correction Vector Databases…",
+      "url": "https://www.adzuna.in/details/5975997462?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "AI Operation Engineer",
+      "company": "Umanist Staffing LLC",
+      "location": "Pune, Maharashtra",
+      "created": "2026-12-13T09:46:54Z",
+      "salaryMin": 800000,
+      "salaryMax": 1800000,
+      "description": " AI Operation Engineer Location: Pune, Maharashtra Work Mode: Work From Office (WFO) Experience: 9–12 Years Notice Period: Immediate joines Preferred Candidates: Local candidates based in Pune  Role Overview We are seeking an experienced AI Operation Engineer to develop, evaluate, test, monitor, and support AI agents and LLM-powered applications across their development and production lifecycle. The ideal candidate must have strong hands-on expertise in Python((890)), LangChain, LangGraph, Open…",
+      "url": "https://www.adzuna.in/details/6002066023?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "SDET / QA Engineer",
+      "company": "Cyberidentitysolutions",
+      "location": "India",
+      "created": "2026-12-08T00:29:05Z",
+      "salaryMin": 150000,
+      "salaryMax": 160000,
+      "description": "Role: Senior SDET / QA Engineer Agentic AI Platform Experience: 5 Years Work Mode: Hybrid PAN India (3 days per week from HCL office only) Shift Timing: 2:00 PM 11:00 PM IS T Role Summary We are looking for a hands-on Senior SDET / QA Engineer to ensure the quality, reliability, and production readiness of enterprise Agentic AI applications through automation, API testing, AI validation, and cloud-native testing practices. The ideal candidate should have strong experience in software testing, t…",
+      "url": "https://www.adzuna.in/details/5993596897?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "FBS Agile Dev Team Member I",
+      "company": "Capgemini",
+      "location": "Pune, Maharashtra",
+      "created": "2026-11-24T18:21:16Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Required Branch(es) of study Programming: Python, SQL, Java, Object-Oriented Programming Generative AI: LLMs, Prompt Engineering, LLM API Integration, Open-Source LLMs RAG and LLM Applications: RAG, Custom Python RAG Pipelines, Document Processing, Text Chunking, Embeddings, Semantic Search, Context Retrieval LLM Evaluation and Automation: RAG Evaluation, Retrieval and Response Evaluation, Quality Assessment, AI Automation, Code Transformation, AI Validation and Auto-Correction Vector Databases…",
+      "url": "https://www.adzuna.in/details/5977110060?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "FBS Agile Dev Team Member I",
+      "company": "Capgemini",
+      "location": "Hyderabad, Telangana",
+      "created": "2026-11-24T18:21:16Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Required Branch(es) of study Programming: Python, SQL, Java, Object-Oriented Programming Generative AI: LLMs, Prompt Engineering, LLM API Integration, Open-Source LLMs RAG and LLM Applications: RAG, Custom Python RAG Pipelines, Document Processing, Text Chunking, Embeddings, Semantic Search, Context Retrieval LLM Evaluation and Automation: RAG Evaluation, Retrieval and Response Evaluation, Quality Assessment, AI Automation, Code Transformation, AI Validation and Auto-Correction Vector Databases…",
+      "url": "https://www.adzuna.in/details/5977110032?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "Automation and AI product testing",
+      "company": "Nasugroupcom",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-06T18:34:22Z",
+      "salaryMin": 900000,
+      "salaryMax": 1000000,
+      "description": "Job Summary We are looking for an experienced AI Automation Tester with hands-on experience in testing AI-powered products and applications. The ideal candidate should have strong expertise in Playwright automation, along with practical experience in LLM evaluations (Evals), Golden Datasets (Goldens), and AI Observability. Key Responsibilities Design, develop and execute automated test scripts using Playwright . Test AI-powered applications, LLM-based products and Generative AI solutions. Work …",
+      "url": "https://www.adzuna.in/details/5955679232?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "DE&A - AIML - Machine Learning - Python",
+      "company": "Zensar Technologies",
+      "location": "India",
+      "created": "2026-12-10T22:17:48Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Description Review client's setup: chatbot service, agents and tools, and the Snowflake data layer. Fix AI performance: slow responses, latency, cost, prompts, tool design. Improve answer quality: evals, LangSmith traces, guardrails against wrong numbers. Suggest and prototype new use cases. Responsibilities Outcome/ Deliverable -: Measurably faster and more accurate AI responses. A documented evaluation framework the team can keep running. A prioritized roadmap of new use cases, with at least …",
+      "url": "https://www.adzuna.in/details/5998111173?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "AI Engineer - Agentic AI / GenAI",
+      "company": "SecNinjaz Technologies LLP",
+      "location": "Maurya Enclave, North West Delhi",
+      "created": "2026-11-19T06:42:28Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Secninjaz Technologies | AI Engineering Resource Profile 1 AI Engineer - Agentic AI / GenAI Company: Secninjaz Technologies | Project: Agentic Native GRC Platform Experience: 2-4 years preferred; relevant hands-on production experience is essential | Type: Full-time About the Project We are building an AI-native Governance, Risk, and Compliance (GRC) platform that uses specialized AI agents to automate compliance workflows, evidence collection, policy management, assessments, continuous monitor…",
+      "url": "https://www.adzuna.in/details/5970900947?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "AI Evaluation Expert - Rubric Specialist",
+      "company": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-17T15:06:21Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Evaluation Rubric Reviewer Type: Contract Compensation: $40–$75/hour Location: Remote Role Responsibilities Review AI-drafted tasks and evaluate model attempts for fairness and accuracy. Assess if the grading rubric aligns with the prompt a…",
+      "url": "https://www.adzuna.in/details/5968866387?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "AI Rubric Reviewer - Fully Remote",
+      "company": "Mercor",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-18T15:07:22Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: AI Evaluation Rubric Reviewer Type: Contract Compensation: $40–$75/hour Location: Remote Role Responsibilities Review AI-drafted tasks and evaluate model attempts for fairness and accuracy. Assess if the grading rubric aligns with the prompt a…",
+      "url": "https://www.adzuna.in/details/5970077750?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "LLM evaluation"
+     },
+     {
+      "title": "Digital Traineeship",
+      "company": "Signify",
+      "location": "India",
+      "created": "2026-11-18T22:06:13Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About Signify Through bold discovery and cutting-edge innovation, we lead an industry that is vital for the future of our planet: lighting. Through our leadership in connected lighting and the Internet of Things, we're breaking new ground in data analytics, AI, and smart solutions for homes, offices, cities, and beyond. At Signify, you can shape tomorrow by building on our incredible 125 year legacy while working toward even bolder sustainability goals. Our culture of continuous learning, creat…",
+      "url": "https://www.adzuna.in/details/5970523262?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "chatbot quality"
+     }
+    ]
+   },
+   "skills": {
+    "capabilities": [
+     {
+      "capability_id": "conv_analysis",
+      "postings_mentioning": 1
+     },
+     {
+      "capability_id": "prompt_design",
+      "postings_mentioning": 3
+     },
+     {
+      "capability_id": "eval_sampling",
+      "postings_mentioning": 8
+     },
+     {
+      "capability_id": "workflow_automation",
+      "postings_mentioning": 7
+     },
+     {
+      "capability_id": "python",
+      "postings_mentioning": 5
+     },
+     {
+      "capability_id": "sql",
+      "postings_mentioning": 3
+     },
+     {
+      "capability_id": "ai_failure",
+      "postings_mentioning": 4
+     },
+     {
+      "capability_id": "compliance_docs",
+      "postings_mentioning": 1
+     }
+    ],
+    "emerging_terms": [
+     "LangChain",
+     "LangGraph",
+     "Playwright",
+     "RAG",
+     "Vector Databases",
+     "LangSmith"
+    ],
+    "summary": "Employers are heavily seeking skills in AI evaluation, prompt design, workflow automation, and Python/SQL development, with emerging demand for LangChain, LangGraph, Playwright, RAG, vector databases, and LangSmith tools.",
+    "mode": "live",
+    "provider": "Groq"
+   }
+  },
+  "k-agents": {
+   "research": [
+    159,
+    495,
+    337,
+    336,
+    718,
+    2147,
+    2126,
+    2521,
+    3153
+   ],
+   "community": [
+    228,
+    363,
+    471,
+    520,
+    645,
+    2318,
+    1430,
+    1312,
+    1268
+   ],
+   "postings": {
+    "count": 8458,
+    "samples": [
+     {
+      "title": "AI Automation Specialist",
+      "company": "WebIndia Inc.",
+      "location": "Naranpura Vistar, Ahmedabad",
+      "created": "2026-12-08T20:55:01Z",
+      "salaryMin": 500000,
+      "salaryMax": 700000,
+      "description": "This is a remote position. Highlights: Position Title: AI Automation Specialist Exp: 1.5 years Job Location: Remote Role Overview We are hiring an AI Automation Specialist on a contractual basis to understand our business processes and automate them end to end using AI tools and automation platforms. You will reduce manual work, connect business tools, and build reliable workflows with minimal oversight. This is a hands-on business automation role, not a traditional software developer role. We …",
+      "url": "https://www.adzuna.in/details/5994719099?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "Excel & Automation Specialist",
+      "company": "Nextgen Digital Solutions",
+      "location": "India",
+      "created": "2026-11-06T08:53:55Z",
+      "salaryMin": 600000,
+      "salaryMax": 1000000,
+      "description": "Job Description – Excel & Automation Specialist Location: Mumbai Experience: 3–5 Years Employment Type: Full-time Company Description NDS Infotech Ltd is a Microsoft Solution Partner specializing in consulting, implementation, and support services for digital transformation with Automation, Low Code, Analytics & AI. NDS offers solutions in Intelligent Applications, Agentic AI solutions, Custom AI Assistants, Data & Analytics, Robotic/Business Process Automation, Low Code Solutions, and Demand, …",
+      "url": "https://www.adzuna.in/details/5955041421?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "Order Automation Specialist",
+      "company": "VSERVE EBUSINESS SOLUTIONS INDIA PRIVATE LIMITED",
+      "location": "Coimbatore South, Coimbatore",
+      "created": "2026-11-18T01:02:03Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Order Automation Specialist: Job Description Who we are looking for We want someone who finishes things and digs for the cause, ahead of any particular title or years of experience. Must have Hands-on order-to-cash or procure-to-pay work in an ERP: sales orders, pricing, customer part numbers, purchase orders. Working knowledge of B2B transactions: purchase orders, order confirmations, ASNs and invoices, and how they fail. Comfort in several systems at once, and the habit of tracing an error ba…",
+      "url": "https://www.adzuna.in/details/5969314813?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "Marketing Automation Specialist",
+      "company": "Tussle Digital",
+      "location": "Gurgaon, Haryana",
+      "created": "2026-11-16T22:22:37Z",
+      "salaryMin": 30000,
+      "salaryMax": 40000,
+      "description": "Location Sector 19, Gurugram Salary 3LPA - 4LPA Tools HubSpot (Required) Salesforce Marketing Cloud (Desirable) Dynamics Real-time (Desirable) Eloqua (Desirable) Zapier (Required) Zoho (Required) MailChimp (Required) PowerAutomate (Required) Company Description Tussle Digital is a leading digital marketing agency based in Sydney, Australia, specializing in Web, Online Marketing, Digital Marketing, and E-Commerce Solutions. We provide a wide range of services from web design and content creation…",
+      "url": "https://www.adzuna.in/details/5967983716?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "AppSec Automation Specialist",
+      "company": "FNZ",
+      "location": "India",
+      "created": "2026-11-22T22:34:32Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "AppSec Automation Specialist About FNZ FNZ is committed to opening up wealth so that everyone, everywhere can invest in their future on their terms. We know the foundation to do that already exists in the wealth management industry, but complexity holds firms back. We created wealth’s growth platform to help. We provide a global, end-to-end wealth management platform that integrates modern technology with business and investment operations. All in a regulated financial institution. We partner w…",
+      "url": "https://www.adzuna.in/details/5975263381?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "AI Automation Specialist",
+      "company": "Shivalik Design Pvt Ltd",
+      "location": "Faridabad, Haryana",
+      "created": "2026-11-01T17:24:12Z",
+      "salaryMin": 540000,
+      "salaryMax": 1200000,
+      "description": "Shivalik Design Pvt Ltd — GOTS-certified garment export house in Faridabad, Haryana, manufacturing for UK/EU brands. We are hiring for a full-time, on-site role in Faridabad. About the role: We are looking for an AI Automation Specialist to design and run no-code / low-code automation and AI-agent workflows that connect our factory, supply-chain and office systems. What you'll do: - Build automation workflows using no-code tools (n8n, Zapier, Make) and AI assistants. - Integrate ChatGPT and Gem…",
+      "url": "https://www.adzuna.in/details/5949126813?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "Automation Specialist (Remote)",
+      "company": "Sattva Consulting",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-10-11T16:59:38Z",
+      "salaryMin": 0,
+      "salaryMax": 800000,
+      "description": "The Opportunity We are looking for an automation specialist who will play a key role in Sattva's digitisation initiatives. Our rapid growth in the last year has underscored the importance of technology-driven solutions to manage business processes at scale. Currently our tech landscape is a collection of best-of-breed SaaS solutions that need to be integrated/extended based on business needs. This role involves identifying automation opportunities and realising them through low/no-code platform…",
+      "url": "https://www.adzuna.in/details/5923259245?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "Quality Automation Specialist",
+      "company": "Natwest Group",
+      "location": "Chennai, Tamil Nadu",
+      "created": "2026-12-05T22:25:52Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Join us as a Quality Automation Specialist In this key role, you’ll be undertaking and enabling automated testing activities in all delivery models We’ll look to you to support teams to develop quality solutions and enable continuous integration and assurance of defect free deployment of customer value You’ll be working closely with feature teams and a variety of stakeholders, giving you great exposure to professional development opportunities We're offering this role at associate level What yo…",
+      "url": "https://www.adzuna.in/details/5991339428?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "AI Automation Specialist",
+      "company": "Nokia Global",
+      "location": "India",
+      "created": "2026-12-07T22:17:06Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Description As AI Automation Specialist with a strong passion for AI-native software engineering and hands-on expertise in Agentic AI, Generative AI, and autonomous development frameworks. The ideal candidate will be capable of translating business requirements into production-ready applications by leveraging AI-powered development workflows, multi-agent systems, and modern software engineering practices. This role requires the ability to rapidly design, build, test, and deploy customer-specifi…",
+      "url": "https://www.adzuna.in/details/5993513351?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "CSU Automation Specialist",
+      "company": "Bechtel",
+      "location": "Vadodara, Gujarat",
+      "created": "2026-12-11T22:46:36Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Requisition ID: 296347 Relocation Authorized: None Telework Type: Full-Time Office/Project Work Location: Vadodara Extraordinary teams building inspiring projects: Since 1898, we have helped customers complete more than 25,000 projects in 160 countries on all seven continents that have created jobs, grown economies, improved the resiliency of the world's infrastructure, increased access to energy, resources, and vital services, and made the world a safer, cleaner place. Differentiated by the qu…",
+      "url": "https://www.adzuna.in/details/5999955774?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "automation specialist"
+     },
+     {
+      "title": "AI Agent QC",
+      "company": "Ringg AI",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-11T22:05:32Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About the role We’re looking for an Agent QC to audit our AI agents across calls and conversations, identify issues, and build test cases to improve agent quality continuously. What you’ll do Audit calls, transcripts and agent actions for accuracy and quality Identify and categorise issues, edge cases and failure patterns Create and run test cases for different agent workflows Track recurring issues and work with Product/Engineering to resolve them Help build quality benchmarks and evaluation p…",
+      "url": "https://www.adzuna.in/details/5961863995?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI agent"
+     },
+     {
+      "title": "Builder – AI Agents",
+      "company": "Skit",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-12T22:15:35Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About Skit.ai Skit.ai is the pioneer Conversational AI company transforming collections with omnichannel GenAI-powered assistants. Skit.ai’s Collection Orchestration Platform, the world’s first solution, streamlines collection conversations by syncing channels and accounts. Skit.ai’s Large Collection Model (LCM), a collection LLM, powers the strategy engine to optimize interactions, enhance customer experiences, and boost bottom lines for enterprises. Skit.ai has received several awards and rec…",
+      "url": "https://www.adzuna.in/details/6001437217?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI agent"
+     }
+    ]
+   },
+   "skills": {
+    "capabilities": [
+     {
+      "capability_id": "workflow_automation",
+      "postings_mentioning": 6
+     },
+     {
+      "capability_id": "process_mapping",
+      "postings_mentioning": 4
+     },
+     {
+      "capability_id": "stakeholder_mgmt",
+      "postings_mentioning": 2
+     },
+     {
+      "capability_id": "ai_failure",
+      "postings_mentioning": 1
+     }
+    ],
+    "emerging_terms": [
+     "Zapier",
+     "Make",
+     "n8n",
+     "PowerAutomate",
+     "low-code/no-code platforms",
+     "generative AI"
+    ],
+    "summary": "Employers are hiring for roles that design, build and maintain end‑to‑end automated workflows, often using no‑code/low‑code tools and AI agents, with an emphasis on process mapping and handling failure patterns.",
+    "mode": "live",
+    "provider": "Groq"
+   }
+  },
+  "k-govern": {
+   "research": [
+    279,
+    962,
+    537,
+    628,
+    1336,
+    3953,
+    2963,
+    3296,
+    2568
+   ],
+   "community": [
+    6,
+    12,
+    12,
+    7,
+    7,
+    8,
+    5,
+    23,
+    13
+   ],
+   "postings": {
+    "count": 3665,
+    "samples": [
+     {
+      "title": "AI Governance",
+      "company": "Weekday AI",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-17T18:14:38Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "This role is for one of Weekday’s clients Salary range: Rs 1000000 - Rs 2000000 (ie INR 10 - 20 LPA) Min Experience: 2 years Location: Bengaluru, Karnataka, India JobType: full-time We are looking for an AI Governance Specialist with 2–4 years of experience in AI governance, Responsible AI, and AI risk management. The ideal candidate will help establish and implement governance frameworks that ensure artificial intelligence systems are developed, deployed, and monitored responsibly, ethically, …",
+      "url": "https://www.adzuna.in/details/5968976305?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "AI Governance",
+      "company": "Infosys Limited",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-14T09:35:52Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Job Description: We are looking for a Responsible AI RAI Compliance Lead to oversee the organization s compliance with AI governance and ethical standards The RAI Compliance Lead will play a crucial role in developing implementing and managing AI compliance frameworks to ensure that our AI systems meet regulatory ethical and transparency requirements This role involves working closely with various internal teams including legal data science AI development and external regulatory bodies to ensur…",
+      "url": "https://www.adzuna.in/details/5965201253?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "AI Governance Specialist",
+      "company": "Weekday AI",
+      "location": "India",
+      "created": "2026-12-16T15:32:59Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "This role is for one of Weekday’s clients Salary range: Rs 1000000 - Rs 2500000 (ie INR 10 - 25 LPA) Min Experience: 4 years Location: Bengaluru, Karnataka, India JobType: full-time Your work will sit at the intersection of security, identity and AI governance. You'll help answer questions like: Which agents are running across the organization, and what can each one access? How do we turn GDPR, EU AI Act and DPDP requirements into controls we can configure and evidence? What guardrails are need…",
+      "url": "https://www.adzuna.in/details/6006130674?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "Manager- AI Governance",
+      "company": "r3 Consultant",
+      "location": "Chennai, Tamil Nadu",
+      "created": "2026-11-28T12:26:13Z",
+      "salaryMin": 2400000,
+      "salaryMax": 3600000,
+      "description": "JOB DESCRIPTION Manager – AI Governance & Control Architecture Location: Chennai (Work Location – Chennai Only) Experience: 8–12 Years Relevant Experience: 6–10 Years in AI Governance, AI Risk & Compliance, Security Architecture, Data Governance, Privacy or AI/ML Governance Compensation: 24–36 LPA Notice Period: Immediate to 60 Days Preferred | Candidates with 90 Days Notice Period Generally Not Preferred Level: L3 – G8 1. Role Overview We are looking for an experienced Manager – AI Governance …",
+      "url": "https://www.adzuna.in/details/5981442231?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "AI Governance Lead",
+      "company": "Astellas Pharma",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-12T12:31:58Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About Astellas Astellas is a global life sciences company committed to turning innovative science into VALUE for patients. We provide transformative therapies in disease areas that include oncology, ophthalmology, urology, immunology and women's health. Through our research and development programs, we are pioneering new healthcare solutions for diseases with high unmet medical need. Learn more at Astellas.com (https://www.astellas.com/en) . Are you driven to make a real difference in the lives…",
+      "url": "https://www.adzuna.in/details/5962711617?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "AI Governance Specialist",
+      "company": "Astellas Pharma",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-12T12:31:58Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About Astellas Astellas is a global life sciences company committed to turning innovative science into VALUE for patients. We provide transformative therapies in disease areas that include oncology, ophthalmology, urology, immunology and women's health. Through our research and development programs, we are pioneering new healthcare solutions for diseases with high unmet medical need. Are you driven to make a real difference in the lives of patients? We're seeking passionate individuals who thri…",
+      "url": "https://www.adzuna.in/details/5962711619?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "AI Governance, Senior Associate",
+      "company": "Huron Consulting Services",
+      "location": "India",
+      "created": "2026-11-11T22:13:55Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Huron is redefining what a global consulting organization can be. Advancing new ideas every day to build even stronger clients, individuals and communities. We’re helping our clients find new ways to drive growth, enhance business performance and sustain leadership in the markets they serve. And, we’re developing strategies and implementing solutions that enable the transformative change they need to own their future. As a member of the Huron corporate team, you’ll help to evolve our business m…",
+      "url": "https://www.adzuna.in/details/5961880425?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "AI Governance, Senior Associate",
+      "company": "Huron Consulting Group",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-11T12:29:59Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Hybrid Bangalore India - Outer Ring Road Full time JR-0017159 Huron is redefining what a global consulting organization can be. Advancing new ideas every day to build even stronger clients, individuals and communities. We're helping our clients find new ways to drive growth, enhance business performance and sustain leadership in the markets they serve. And, we're developing strategies and implementing solutions that enable the transformative change they need to own their future. As a member of …",
+      "url": "https://www.adzuna.in/details/5961249403?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "Compliance Analyst - AI Governance",
+      "company": "AlphaSense",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-05T21:42:57Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise…",
+      "url": "https://www.adzuna.in/details/5954468469?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "Compliance Analyst - AI Governance",
+      "company": "AlphaSense",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-06T22:05:03Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About AlphaSense: The world’s most sophisticated companies rely on AlphaSense to remove uncertainty from decision-making. With market intelligence and search built on proven AI, AlphaSense delivers insights that matter from content you can trust. Our universe of public and private content includes equity research, company filings, event transcripts, expert calls, news, trade journals, and clients’ own research content. The acquisition of Tegus by AlphaSense in 2024 advances our shared mission t…",
+      "url": "https://www.adzuna.in/details/5955808644?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "AI governance"
+     },
+     {
+      "title": "Senior Model Risk Analyst, AI & Model Risk",
+      "company": "Block",
+      "location": "India",
+      "created": "2026-11-26T18:38:09Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Block is one company built from many blocks, all united by the same purpose: economic empowerment. We build technology that increases access and independence for sellers, individuals, and artists around the world. Working at Block means working on and across our brands—Square, Cash App, Afterpay, TIDAL, Spiral, and Proto— in roles that connect, enable, and push all of them forward faster. We’re remote-first by design and operate with intelligence at the center of everything we do. At Block, you…",
+      "url": "https://www.adzuna.in/details/5979612067?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "model risk"
+     },
+     {
+      "title": "Senior Model Risk Analyst, AI & Model Risk",
+      "company": "Block",
+      "location": "India",
+      "created": "2026-11-26T18:38:10Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Block is one company built from many blocks, all united by the same purpose: economic empowerment. We build technology that increases access and independence for sellers, individuals, and artists around the world. Working at Block means working on and across our brands—Square, Cash App, Afterpay, TIDAL, Spiral, and Proto— in roles that connect, enable, and push all of them forward faster. We’re remote-first by design and operate with intelligence at the center of everything we do. At Block, you…",
+      "url": "https://www.adzuna.in/details/5979612131?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "model risk"
+     }
+    ]
+   },
+   "skills": {
+    "capabilities": [
+     {
+      "capability_id": "risk_analytics",
+      "postings_mentioning": 12
+     },
+     {
+      "capability_id": "compliance_docs",
+      "postings_mentioning": 12
+     },
+     {
+      "capability_id": "stakeholder_mgmt",
+      "postings_mentioning": 12
+     },
+     {
+      "capability_id": "process_mapping",
+      "postings_mentioning": 9
+     }
+    ],
+    "emerging_terms": [
+     "GDPR",
+     "EU AI Act",
+     "DPDP",
+     "Responsible AI",
+     "AI risk management",
+     "model risk"
+    ],
+    "summary": "Employers are hiring for AI governance roles that focus on risk analytics, compliance documentation, stakeholder management, and process mapping.",
+    "mode": "live",
+    "provider": "Groq"
+   }
+  },
+  "k-hardship": {
+   "research": [
+    37,
+    82,
+    68,
+    40,
+    59,
+    111,
+    97,
+    87,
+    117
+   ],
+   "community": [
+    4,
+    2,
+    3,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "postings": {
+    "count": 30,
+    "samples": [
+     {
+      "title": "Collection Specialist",
+      "company": "Video SDK",
+      "location": "Althan, Surat",
+      "created": "2026-12-08T20:55:01Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Job Details : Role : Collection Specialist Location : Surat, Gujarat (Onsite) Experience : 6 Month - 2 Years Education requirement : MBA: Finance/Marketing About Role : Own accounts receivable end to end across enterprise contracts, self-serve accounts and cloud marketplace sales, billed in INR and USD. Responsibilities Track every open invoice and run the dunning cycle: reminders, follow-ups and escalations. Work with customers' finance teams on POs, vendor registration and procurement portals…",
+      "url": "https://www.adzuna.in/details/5994719104?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Collections specialist",
+      "company": "VSERVE EBUSINESS SOLUTIONS INDIA PRIVATE LIMITED",
+      "location": "Coimbatore South, Coimbatore",
+      "created": "2026-11-30T22:59:57Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Collections Representative Accounts Receivable (AR) | Finance & Credit Operations 1. Position Overview The Collections Representative will work closely with the Finance and Credit teams to manage an assigned portfolio of customer accounts and ensure timely collection of outstanding receivables. The role involves monitoring overdue invoices, communicating with customers, supporting payment reconciliation, and coordinating with internal teams to resolve invoice disputes. The individual is expecte…",
+      "url": "https://www.adzuna.in/details/5983479123?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Collection Specialist",
+      "company": "Olyv Smartcoin Financial",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-12-12T09:32:53Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Urgent Hiring for Collection Specialist at Olyv Bengaluru (100% Work from Office) We are looking for confident, target-driven Collection Specialists (Freshers & Experienced) to join Olyv in Bengaluru. Key Responsibilities: Make outbound calls and handle inbound customer queries regarding loan EMI repayments. Explain digital payment options clearly and help customers complete timely repayments. Handle customer concerns politely and negotiate realistic payment commitments. Update call statuses an…",
+      "url": "https://www.adzuna.in/details/6000574201?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Collections Specialist",
+      "company": "Clarivate",
+      "location": "India",
+      "created": "2026-12-01T22:26:04Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "We are looking for a Collections Specialist to join our Collections team in Noida. This is an amazing opportunity to work on multiple products with the business. We have a great skill set in Collections and we would love to speak with you if you have skills in Accounts receivables, Credit control, Collections. About You – experience, education, skills, and accomplishments Minimum 2 years of relevant work experience with good knowledge of Accounts receivables, collections, Reconciliation of cust…",
+      "url": "https://www.adzuna.in/details/5984909452?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Collections Specialist",
+      "company": "Clarivate",
+      "location": "Chennai, Tamil Nadu",
+      "created": "2026-12-01T22:21:42Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "We are looking for a Collections Specialist to join our Collections team in Chennai. This is an amazing opportunity to work on multiple products with the business. We have a great skill set in Collections and we would love to speak with you if you have skills in Accounts receivables, Credit control, Collections. About You – experience, education, skills, and accomplishments Minimum 1 years of relevant work experience with good knowledge of Accounts receivables, collections, Reconciliation of cu…",
+      "url": "https://www.adzuna.in/details/5984904640?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Collections Specialist",
+      "company": "Microlise Telematics",
+      "location": "Pune, Maharashtra",
+      "created": "2026-09-21T21:39:57Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Reporting to: Credit Control Manager Working hours: UK Shift Job Responsibilities: Collections escalation and On Stop process * Manage the collections escalation process for overdue accounts, ensuring pre-escalation steps are complete before formal action is taken. * Liaise with Sales and internal teams to obtain additional contacts, background information and context needed to support resolution. * Carry out customer and business checks using Companies House and online research where required.…",
+      "url": "https://www.adzuna.in/details/5892947527?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Collection, Specialist",
+      "company": "Avient",
+      "location": "Thane, Maharashtra",
+      "created": "2026-10-27T21:33:17Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Description Job Summary :- The Collections Analyst – US Region will be responsible for managing and improving the cash collection process for customers across the United States. The role requires a strong analytical mindset, deep expertise in Excel (including VBA/Macros), and the ability to partner with sales, finance, and operations teams to optimize working capital and minimize overdue receivables. Responsibilities Key Responsibilities: 1. Collections Management Manage end-to-end collection a…",
+      "url": "https://www.adzuna.in/details/5943581912?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Collection Specialist",
+      "company": "Multiplier Technologies",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-11-08T23:14:28Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About Job At Multiplier, we are seeking a highly skilled and experienced Account Receivable professional to join our team. As an Account Receivable specialist, you will be responsible for managing the entire billing cycle, ensuring timely and accurate payments from our clients. Your expertise in resolving client queries and discrepancies will be crucial in maintaining a positive relationship with our clients. In this role, you will have the opportunity to work closely with cross-functional team…",
+      "url": "https://www.adzuna.in/details/5958330061?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Credit and Collections Specialist",
+      "company": "Kroll",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-25T22:18:14Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Description Credit and Collections Specialist We are seeking a highly skilled and motivated Credit and Collections Specialist to join our team. The ideal candidate will have extensive experience managing stakeholder communication, invoicing, collection strategy and detail oriented approach. This is a hybrid role from Mumbai Powai location and work hours are 2pm – 11pm IST. Responsibilities: Monitor customer accounts, identify overdue balances, and proactively drive collection activity. Maintain…",
+      "url": "https://www.adzuna.in/details/5978632935?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Billing & Collections Specialist",
+      "company": "HyperGuest",
+      "location": "India",
+      "created": "2026-11-07T22:59:18Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "HyperGuest is looking for a Billing & Collections Specialist to support the Finance department in streamlining the billing and collection process. We are seeking for a person who is passionate about working with numbers, self-motivation, with excellent analytical skills to take responsibility for all global billing and collection operations. Take ownership of the monthly accounts receivable process, including invoicing and payments. Communicate, negotiate, and provide support to global business…",
+      "url": "https://www.adzuna.in/details/5957256336?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "collections specialist"
+     },
+     {
+      "title": "Corporate Advisory Associate",
+      "company": "T & M Services Consulting Private Limited",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-10-28T07:53:46Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Role: Associate– Corporate Advisory Location: Mumbai Key Responsibilities: • Lead origination and execution of mandates related to Debt Syndication, M&A, Private Equity, and Debt Resolution. • Drive Business Development and forge new client relationships. • Prepare and present Information Memorandums (IMs) and pitch decks. • Build and analyze complex financial models. • Conduct Project Appraisals, due diligence, and support deal closures. • Collaborate with Banks, Financial Institutions, Corpor…",
+      "url": "https://www.adzuna.in/details/5944001332?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "debt resolution"
+     },
+     {
+      "title": "Relationship Manager - Buyside - Bangalore",
+      "company": "Mango Advisors",
+      "location": "Karnataka, India",
+      "created": "2026-11-12T22:00:24Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "RM (REAL ESTATE-BUY SIDE) Mango Advisors is a premier investment banking firm, distinguished for its specialized focus on the real estate sector. With a seasoned team of industry experts at its helm, Mango Advisors offers a comprehensive suite of financial services tailored to meet the diverse needs of its clients. Real Estate Vertical: In the dynamic realm of real estate, Mango Advisors stands as a beacon of expertise, providing a wide array of services to developers, investors, and landowners…",
+      "url": "https://www.adzuna.in/details/5963427082?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "debt resolution"
+     }
+    ]
+   },
+   "skills": {
+    "capabilities": [
+     {
+      "capability_id": "reconciliation",
+      "postings_mentioning": 4
+     },
+     {
+      "capability_id": "negotiation",
+      "postings_mentioning": 3
+     },
+     {
+      "capability_id": "stakeholder_mgmt",
+      "postings_mentioning": 3
+     }
+    ],
+    "emerging_terms": [
+     "Accounts Receivable",
+     "Credit Control",
+     "Dunning Cycle",
+     "VBA/Macros",
+     "Debt Syndication",
+     "Information Memorandums"
+    ],
+    "summary": "The market is hiring for accounts receivable management, debt collection operations, and financial advisory services.",
+    "mode": "live",
+    "provider": "Google Gemini"
+   }
+  },
+  "k-advisory": {
+   "research": null,
+   "community": [
+    49,
+    43,
+    40,
+    48,
+    51,
+    64,
+    18,
+    17,
+    18
+   ],
+   "postings": {
+    "count": 6680,
+    "samples": [
+     {
+      "title": "Financial Advisor",
+      "company": "Weekday AI",
+      "location": "India",
+      "created": "2026-10-01T19:32:45Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "This role is for one of Weekday’s clients Min Experience: 3 years Location: Bengaluru, Karnataka, India JobType: full-time Requirements Develop a deep understanding of our philosophy, approach, and suite of services to effectively align client needs with tailored financial solutions Conduct thorough assessments of client profiles to design personalized financial plans based on their goals, risk appetite, and financial position Monitor the implementation and progress of financial plans, holding …",
+      "url": "https://www.adzuna.in/details/5905734032?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Financial Advisor",
+      "company": "Smart Financial Planners",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-01T18:25:16Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Role Overview As a Financial Advisor you’ll be responsible for advising clients on life-stage-based investment and insurance planning using a consultative and data-driven approach. You will serve as the client’s financial ally, presenting personalized Family Investment Portfolios (FIPs), recommending financial products in our basket, and ensuring periodic reviews. This role suits motivated finance professionals seeking structured career growth and meaningful impact . Key Responsibilities Conduc…",
+      "url": "https://www.adzuna.in/details/5984617233?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Financial Advisor",
+      "company": "Money Honey Financial Services Private Limited",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-11-26T18:44:54Z",
+      "salaryMin": 200000,
+      "salaryMax": 400000,
+      "description": "Job Description: 1.Financial Advisor role is to be in touch with investor over the phone and update them about latest ongoing schemes (which includes, Mutual Funds, Bonds etc.). 2.Help them to make wise investment decision based on various factors. Business development and acquisition of new investor is the key criteria of performance matrix. Qualification: Minimum Graduate from any stream. Experience: Fresher’s can apply. Remuneration: As per company norms Working days: Monday to Saturday (fir…",
+      "url": "https://www.adzuna.in/details/5979635554?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Financial Advisor",
+      "company": "Reliance Nippon Life Insurance",
+      "location": "Lucknow, Uttar Pradesh",
+      "created": "2026-12-07T18:20:59Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "This job is provided by apna.co This is highly exciting job role with huge reward & recognition. Skill & Work Required :: Commom investment knowledge. Lead generation and need analysis Provide Customised solution to potential customer. Team Halndelling & Team management after promotion. Repersent company at some events. Note- Indusrty Best Training & Senior support available to secure your career & ensure promotion within time period Note- Nataional and international trip also available as per …",
+      "url": "https://www.adzuna.in/details/5993357188?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Qualified Financial Advisor",
+      "company": "Weekday AI",
+      "location": "India",
+      "created": "2026-09-25T17:52:52Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "This role is for one of Weekday’s clients Min Experience: 3 years Location: Bengaluru, Karnataka, India JobType: full-time Requirements Develop a deep understanding of our philosophy, approach, and suite of services to effectively align client needs with tailored financial solutions Conduct thorough assessments of client profiles to design personalized financial plans based on their goals, risk appetite, and financial position Monitor the implementation and progress of financial plans, holding …",
+      "url": "https://www.adzuna.in/details/5898313377?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Senior Financial Advisor",
+      "company": "AimsHR Consulting",
+      "location": "India",
+      "created": "2026-10-18T21:16:46Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Job Description: JOB DESCRIPTION: Responsible for providing accurate analysis for new and existing clients as well as handling all sales administration including pricing, query handling, internal documentation and build strong relationships with the operations team to ensure the smooth running of all client accounts. KEY RESPONSIBILITIES INCLUDE: Identify client needs and provide them with right financial planning assistance and asset allocation with the help of our Research & Financial Planner…",
+      "url": "https://www.adzuna.in/details/5933447911?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Relationship Manager / Mutual Fund Distributor / Financial Advisor",
+      "company": "Hunarstreet Technologies Pvt Ltd",
+      "location": "Dhule, Maharashtra",
+      "created": "2026-10-07T16:37:41Z",
+      "salaryMin": 250000,
+      "salaryMax": 400000,
+      "description": "Relationship Manager / Mutual Fund Distributor / Financial Advisor  Key Responsibilities  Market Networking & Presence Create and grow a quality network and exposure in the local market to build strong business reach and brand visibility.  Advisor Acquisition & Management Acquire new financial advisors and distributors from the market. Manage existing advisors/distributors — supporting their performance, motivation, and relationship with the firm.  Certification Requirement Must be AMFI Passed …",
+      "url": "https://www.adzuna.in/details/5916869312?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Finance & Insurance SME - Financial Advisor, Managers & Investment Analyst | T2",
+      "company": "Volga Partners",
+      "location": "India",
+      "created": "2026-12-01T11:14:19Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About the Opportunity Please Note: This is an upcoming intake . We are reviewing applications now to build our talent pipeline for anticipated assignments. Volga Partners is preparing for an upcoming Artificial Intelligence (AI) Content Evaluation Pilot and is seeking experienced Finance & Insurance professionals to join our roster of Subject Matter Experts (SMEs). We are recruiting across three finance and insurance specialties to review specialized content, identify inaccuracies, validate dom…",
+      "url": "https://www.adzuna.in/details/5983934107?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Investor Relations - Analyst / Associate",
+      "company": "iCapital",
+      "location": "India",
+      "created": "2026-12-09T18:43:05Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "About the role iCapital’s Investor Relations team within the Operations and Investment Product Management (OIPM) department is seeking an Associate to service the company’s rapidly growing client base. This is a great opportunity for someone with the desire to work with a broad range of clients within a fast-paced, collaborative, and entrepreneurial environment. The Investor Relations team supports investors, financial advisors, and home office personnel, assisting them with their investments o…",
+      "url": "https://www.adzuna.in/details/5996003528?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Training Manager - L&D",
+      "company": "Kissht",
+      "location": "Kurla, Mumbai",
+      "created": "2026-10-30T21:28:22Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Job Description • Design and deliver training programs on Mutual Funds, SIPs, asset allocation, risk profiling, and investment products. • Conduct training sessions for MFDs, IFAs, financial advisors, and internal sales teams. • Develop training content, presentations, videos, guides, and quizzes. • Create onboarding and refresher training programs for new and existing partners. • Train partners on platform features, processes, products, and customer conversations. • Conduct regular product and…",
+      "url": "https://www.adzuna.in/details/5947087147?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "financial advisor"
+     },
+     {
+      "title": "Relationship Manager/Senior Relationship Manager",
+      "company": "Weekday AI",
+      "location": "India",
+      "created": "2026-11-23T19:56:04Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "This role is for one of Weekday’s clients Salary range: Rs 1000000 - Rs 2000000 (ie INR 10- 20 LPA) Min Experience: 4 years Location: Hyderabad, Telangana, India, Bengaluru, Karnataka, India, Chennai, Tamil Nadu, India JobType: full-time We are seeking an experienced Relationship Manager / Senior Relationship Manager with a strong background in equity broking, capital markets, and wealth distribution to drive client acquisition, revenue growth, and relationship management across UHNI, family of…",
+      "url": "https://www.adzuna.in/details/5976172413?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "relationship manager"
+     },
+     {
+      "title": "Relationship Manager / Senior Relationship Manager",
+      "company": "PrimeTalentBridge",
+      "location": "Hyderabad, Telangana",
+      "created": "2026-10-04T13:19:30Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "RRH PSFG | Hyderabad Location: Hyderabad, Andhra Pradesh, India Work Arrangement: On-site Employment Type: Full-time About the Opportunity One of our financial services clients is looking for a Relationship Manager / Senior Relationship Manager for its Project and Structured Finance Group. Role Details Business: Financial Services Unit: Financial Services Location: Hyderabad Role: Relationship Manager / Senior Relationship Manager Department: Project and Structured Finance Group Eligibility Cri…",
+      "url": "https://www.adzuna.in/details/5911216726?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "relationship manager"
+     }
+    ]
+   },
+   "skills": {
+    "capabilities": [
+     {
+      "capability_id": "product_knowledge",
+      "postings_mentioning": 7
+     },
+     {
+      "capability_id": "consultative",
+      "postings_mentioning": 4
+     },
+     {
+      "capability_id": "stakeholder_mgmt",
+      "postings_mentioning": 3
+     }
+    ],
+    "emerging_terms": [
+     "Mutual Funds",
+     "Asset Allocation",
+     "Wealth Distribution",
+     "Portfolio Planning",
+     "Client Acquisition",
+     "AMFI"
+    ],
+    "summary": "The market is hiring for client-facing advisory and relationship management roles focused on financial product sales and portfolio planning.",
+    "mode": "live",
+    "provider": "Google Gemini"
+   }
+  },
+  "k-manual": {
+   "research": null,
+   "community": [
+    5,
+    5,
+    9,
+    9,
+    7,
+    20,
+    4,
+    8,
+    3
+   ],
+   "postings": {
+    "count": 913,
+    "samples": [
+     {
+      "title": "Data Entry Operator",
+      "company": "Acme Services Private Limited",
+      "location": "Bazargate, Mumbai",
+      "created": "2026-12-11T00:31:29Z",
+      "salaryMin": 300000,
+      "salaryMax": 400000,
+      "description": "Job Description: Enter, update and maintain data accurately in Excel, databases and internal software. Verify information and identify or correct data entry errors and discrepancies. Maintain and organise digital records, files, forms and documents. Check source documents for completeness and ensure information is entered within defined timelines. Prepare basic reports, data summaries and spreadsheets as required. Maintain confidentiality of company and customer information. Coordinate with int…",
+      "url": "https://www.adzuna.in/details/5998252527?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry Operator",
+      "company": "Real Placements",
+      "location": "India",
+      "created": "2026-11-27T22:05:42Z",
+      "salaryMin": 1152000,
+      "salaryMax": 1584000,
+      "description": "Job Description: A Data Entry Operator plays a crucial role in maintaining accurate and up-to-date records within an organization. They are responsible for entering and updating data into computer systems, databases, spreadsheets, or other digital platforms. This role demands attention to detail, strong organizational skills, and a high level of accuracy. Data Entry Operators are essential for ensuring that an organization's data remains organized, accessible, and error-free.",
+      "url": "https://www.adzuna.in/details/5980891594?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry Operator",
+      "company": "Career Creed HR Services",
+      "location": "Noida, Ghaziabad",
+      "created": "2026-11-28T22:24:48Z",
+      "salaryMin": 1728000,
+      "salaryMax": 2160000,
+      "description": "Job Description: Profile of Data Entry Operator Job Title: Data Entry Operator Department: Administrative/Operations Reports to: Data Entry Supervisor/Manager Job Summary: A Data Entry Operator is responsible for accurately entering and maintaining various types of data into computer systems. They play a critical role in ensuring the integrity and accuracy of organizational data, as well as supporting the efficient operation of the business. The Data Entry Operator works closely with other team…",
+      "url": "https://www.adzuna.in/details/5981934539?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry Operator",
+      "company": "Happiest Resume",
+      "location": "Chennai, Tamil Nadu",
+      "created": "2026-09-30T06:39:56Z",
+      "salaryMin": 100000,
+      "salaryMax": 200000,
+      "description": "DATA ENTRY OPERATOR Company: Fatehpuria Hygiene Private Limited Location: Atchutapuram, Anakapalle, Andhra Pradesh Salary: ₹18,000–₹20,000 In-Hand Experience: 6 Months–1 Year Interview: Virtual Key Responsibilities Enter and update data accurately in Excel/company systems. Maintain daily records, files and documentation. Prepare basic MIS/data reports. Check and correct data errors. Coordinate with different departments for required information. Maintain confidentiality of company data. Require…",
+      "url": "https://www.adzuna.in/details/5903185571?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry Operator",
+      "company": "Happiest Resume",
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "created": "2026-09-26T05:08:59Z",
+      "salaryMin": 100000,
+      "salaryMax": 200000,
+      "description": "DATA ENTRY OPERATOR Company: Fatehpuria Hygiene Private Limited Location: Atchutapuram, Anakapalle, Andhra Pradesh Salary: ₹18,000–₹20,000 In-Hand Experience: 6 Months–1 Year Interview: Virtual Key Responsibilities Enter and update data accurately in Excel/company systems. Maintain daily records, files and documentation. Prepare basic MIS/data reports. Check and correct data errors. Coordinate with different departments for required information. Maintain confidentiality of company data. Require…",
+      "url": "https://www.adzuna.in/details/5898849056?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry Operator",
+      "company": "Happiest Resume",
+      "location": "Bangalore, Karnataka",
+      "created": "2026-09-24T05:09:04Z",
+      "salaryMin": 10000,
+      "salaryMax": 20000,
+      "description": "Job Title: Data Entry Operator Qualifications: 12th Pass Job Description: We are seeking dedicated Data Entry Operators to join our team. The ideal candidates should have basic proficiency in Excel and strong communication skills. They will be responsible for working on a computer, handling order processing, and managing marketplace operations. Responsibilities: • Perform data entry tasks accurately and efficiently. • Process orders and manage marketplace activities. • Utilize basic Excel skill…",
+      "url": "https://www.adzuna.in/details/5895780424?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry Operator",
+      "company": "Happiest Resume",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-09-24T05:09:05Z",
+      "salaryMin": 10000,
+      "salaryMax": 20000,
+      "description": "Job Title: Data Entry Operator Qualifications: 12th Pass Job Description: We are seeking dedicated Data Entry Operators to join our team. The ideal candidates should have basic proficiency in Excel and strong communication skills. They will be responsible for working on a computer, handling order processing, and managing marketplace operations. Responsibilities: • Perform data entry tasks accurately and efficiently. • Process orders and manage marketplace activities. • Utilize basic Excel skill…",
+      "url": "https://www.adzuna.in/details/5895780456?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry Operator",
+      "company": "Happiest Resume",
+      "location": "Mumbai, Maharashtra",
+      "created": "2026-12-03T00:43:12Z",
+      "salaryMin": 10000,
+      "salaryMax": 20000,
+      "description": "Company Name: Fatehpuria Job Profile: Data Entry Operator (DEO) Salary: n17,000 per month Job Location: To be confirmed Job Overview Fatehpuria is looking for a detail-oriented and responsible Data Entry Operator to manage daily data entry tasks, maintain records, and ensure accurate data updates in the company's system. Roles & Responsibilities • Enter and update data in the company's software and Excel sheets. • Maintain and manage daily records and documents. • Check data for accuracy and co…",
+      "url": "https://www.adzuna.in/details/5986636402?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry Operator",
+      "company": "Happiest Resume",
+      "location": "Patna, Bihar",
+      "created": "2026-10-23T07:08:31Z",
+      "salaryMin": 10000,
+      "salaryMax": 20000,
+      "description": "Position Details Company: Fatehpuria Job Profile: Data Entry Operator Salary: n18,000–n20,000 per month Job Summary We are looking for a detail-oriented Data Entry Operator to enter, update, and maintain company information accurately. The candidate should be comfortable working with computers and handling routine data-related tasks while maintaining confidentiality and meeting deadlines. Key Responsibilities • Enter and update data in company systems, spreadsheets, and databases. • Review info…",
+      "url": "https://www.adzuna.in/details/5938549847?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Data Entry operator",
+      "company": "Happiest Resume",
+      "location": "Anakapalle, Visakhapatnam",
+      "created": "2026-09-25T05:06:46Z",
+      "salaryMin": 100000,
+      "salaryMax": 200000,
+      "description": " JOB DESCRIPTION – DATA ENTRY OPERATOR Industry: Warehouse & Logistics Salary: ₹15,000 – ₹18,000/- NTH Gender: Male & Female Both Can Apply Working Hours: 9:00 AM to 6:00 PM Job Role We are looking for a Data Entry Operator with hands-on experience in MIS and Operations for a Warehouse & Logistics company. The candidate should have strong knowledge of MS Excel and be capable of handling operational data and preparing MIS reports accurately. Key Responsibilities - Manage and maintain daily wareh…",
+      "url": "https://www.adzuna.in/details/5897480377?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "data entry operator"
+     },
+     {
+      "title": "Accounts Payable Executive",
+      "company": "Training Basket",
+      "location": "Ator Nagla, Ghaziabad",
+      "created": "2026-11-24T06:45:59Z",
+      "salaryMin": null,
+      "salaryMax": null,
+      "description": "Process and verify vendor invoices, bills, and payment requests. Manage end-to-end accounts payable operations. Ensure timely processing of vendor payments as per agreed payment terms. Verify invoices against purchase orders (POs) and delivery receipts. Maintain accurate records of vendor accounts and payment transactions. Perform vendor statement reconciliation and resolve discrepancies. Handle employee expense claims and reimbursement processing. Prepare payment schedules and maintain account…",
+      "url": "https://www.adzuna.in/details/5976572177?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "accounts payable executive"
+     },
+     {
+      "title": "Accounts Payable Executive",
+      "company": "Kheyti",
+      "location": "Hussainialam, Hyderabad",
+      "created": "2026-11-24T06:45:56Z",
+      "salaryMin": 300000,
+      "salaryMax": 300000,
+      "description": "Looking for an accurate, detail-driven AP Executive to keep payables clean and on time. About Kheyti Kheyti is an agri-tech that helps farmers double incomes and be climate resilient and sustainable. We democratize access to high-tech agriculture solutions by making them farmer-centric, low-cost and by bundling end-to -end services. Our vision is to see every farmer climate-smart. The Opportunity Own Kheyti day-to-day accounts payable work: verify employee reimbursements, book vendor invoices, …",
+      "url": "https://www.adzuna.in/details/5976572147?utm_medium=api&utm_source=ce6c789c",
+      "phrase": "accounts payable executive"
+     }
+    ]
+   },
+   "skills": {
+    "capabilities": [
+     {
+      "capability_id": "stakeholder_mgmt",
+      "postings_mentioning": 10
+     },
+     {
+      "capability_id": "vendor_mgmt",
+      "postings_mentioning": 2
+     },
+     {
+      "capability_id": "reconciliation",
+      "postings_mentioning": 2
+     }
+    ],
+    "emerging_terms": [
+     "Excel",
+     "MIS reporting",
+     "databases",
+     "order processing",
+     "purchase order verification",
+     "expense claim handling"
+    ],
+    "summary": "Employers are hiring detail‑oriented staff to enter and maintain data, prepare basic reports, and manage vendor invoicing and reconciliation.",
+    "mode": "live",
+    "provider": "Groq"
+   }
+  }
+ }
+}

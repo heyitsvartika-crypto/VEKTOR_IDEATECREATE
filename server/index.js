@@ -121,8 +121,12 @@ if (fs.existsSync(dist)) {
   app.get('*', (_req, res) => res.sendFile(path.join(dist, 'index.html')));
 }
 
-// In dev (--api) the API always uses API_PORT or 8787, so a PORT meant for the web server cannot collide with it.
-const port = Number(process.env.API_PORT) || (process.argv.includes('--api') ? 8787 : Number(process.env.PORT) || 8787);
-app.listen(port, () => {
-  console.log(`VEKTOR API on http://localhost:${port}  (live AI: ${isLive() ? activeProviders().map((p) => p.label).join(' -> ') : 'OFF, offline pipelines'})`);
-});
+export default app; // Vercel runs this app as a serverless function (api/index.js)
+
+if (!process.env.VERCEL) {
+  // In dev (--api) the API always uses API_PORT or 8787, so a PORT meant for the web server cannot collide with it.
+  const port = Number(process.env.API_PORT) || (process.argv.includes('--api') ? 8787 : Number(process.env.PORT) || 8787);
+  app.listen(port, () => {
+    console.log(`VEKTOR API on http://localhost:${port}  (live AI: ${isLive() ? activeProviders().map((p) => p.label).join(' -> ') : 'OFF, offline pipelines'})`);
+  });
+}

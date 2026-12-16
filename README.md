@@ -20,6 +20,16 @@ Production-style run (one server, one port):
 npm run build && npm start   # http://localhost:8787
 ```
 
+## Deploy to Vercel
+
+1. vercel.com → Add New → Project → import this GitHub repo. Vercel reads `vercel.json`; keep the defaults.
+2. Before deploying, open Environment Variables and add the same keys as your `.env` (at least `GROQ_API_KEY` and `GEMINI_API_KEY`; add the Adzuna keys for "Crawl now").
+3. Deploy. The pages are served as a static site and `/api` runs as one serverless function (`api/index.js`).
+
+Limits of the hosted demo:
+- Changes made while clicking through (moves, approvals, the AI run log, a new crawl) live in memory and reset when Vercel restarts the function. Record a walkthrough in one sitting.
+- The Forecast page starts from a saved crawl in `server/data/signals-snapshot.json`. Refresh it by running "Crawl now" locally and copying `.cache/signals.json` over it.
+
 ## AI and API keys (all free)
 
 Every AI step runs on free models, tried in order: Groq (fastest), then Google Gemini, then OpenRouter's free models. With no key, each step returns a built-in offline result in the same shape, so the demo never breaks. The full plan is in [docs/AI_PLAN.md](docs/AI_PLAN.md).
