@@ -1,56 +1,41 @@
-import { useState } from 'react';
-import { SCENARIO, ROLES, EMPLOYEES } from './data/scenario.js';
-import Transformation from './views/Transformation.jsx';
-import Evidence from './views/Evidence.jsx';
-import Plan from './views/Plan.jsx';
-import Decision from './views/Decision.jsx';
-import Extract from './views/Extract.jsx';
+import { Routes, Route, Navigate } from 'react-router-dom';
+import * as RTooltip from '@radix-ui/react-tooltip';
+import Shell, { AppProvider } from './components/Shell.jsx';
+import Overview from './views/Overview.jsx';
+import Transformations from './views/Transformations.jsx';
+import TransformationDetail from './views/TransformationDetail.jsx';
+import People from './views/People.jsx';
+import Person from './views/Person.jsx';
+import Decisions from './views/Decisions.jsx';
+import Forecast from './views/Forecast.jsx';
+import Intake from './views/Intake.jsx';
+import Pipeline from './views/Pipeline.jsx';
+import Manager from './views/Manager.jsx';
+import Employee from './views/Employee.jsx';
 import Pitch from './views/Pitch.jsx';
 
-const TABS = [
-  ['transform', '1  Work changes'],
-  ['evidence', '2  Talent evidence'],
-  ['plan', '3  Transition plan'],
-  ['decision', '4  Internal vs external'],
-  ['extract', 'Live evidence extract'],
-  ['pitch', 'Pitch'],
-];
-
 export default function App() {
-  const [tab, setTab] = useState('transform');
-  const [roleId, setRoleId] = useState(ROLES[0].id);
-  const [empId, setEmpId] = useState(EMPLOYEES[0].id);
-  const shared = { roleId, setRoleId, empId, setEmpId };
-
   return (
-    <div className="app">
-      <header className="top">
-        <div className="brand">
-          <span className="logo">V</span>
-          <div>
-            <h1>VEKTOR</h1>
-            <p>Helps companies find the people they already have who could become the people they will need next.</p>
-          </div>
-        </div>
-        <div className="scenario">
-          <b>{SCENARIO.company}</b>
-          <span>{SCENARIO.team} &middot; {SCENARIO.headcount} people &middot; {SCENARIO.trigger}</span>
-          <em>Demo data. Nothing here is a real person or customer.</em>
-        </div>
-      </header>
-      <nav className="tabs">
-        {TABS.map(([id, label]) => (
-          <button key={id} className={tab === id ? 'on' : ''} onClick={() => setTab(id)}>{label}</button>
-        ))}
-      </nav>
-      <main>
-        {tab === 'transform' && <Transformation />}
-        {tab === 'evidence' && <Evidence {...shared} goPlan={() => setTab('plan')} />}
-        {tab === 'plan' && <Plan {...shared} />}
-        {tab === 'decision' && <Decision />}
-        {tab === 'extract' && <Extract />}
-        {tab === 'pitch' && <Pitch />}
-      </main>
-    </div>
+    <AppProvider>
+      <RTooltip.Provider>
+        <Shell>
+          <Routes>
+            <Route path="/" element={<Overview />} />
+            <Route path="/transformations" element={<Transformations />} />
+            <Route path="/transformations/:id" element={<TransformationDetail />} />
+            <Route path="/people" element={<People />} />
+            <Route path="/people/:id" element={<Person />} />
+            <Route path="/decisions" element={<Decisions />} />
+            <Route path="/forecast" element={<Forecast />} />
+            <Route path="/intake" element={<Intake />} />
+            <Route path="/pipeline" element={<Pipeline />} />
+            <Route path="/manager" element={<Manager />} />
+            <Route path="/me" element={<Employee />} />
+            <Route path="/pitch" element={<Pitch />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </Shell>
+      </RTooltip.Provider>
+    </AppProvider>
   );
 }
