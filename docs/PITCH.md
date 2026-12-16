@@ -40,6 +40,18 @@ It isn't today. The long-term defensibility would come from verified transition 
 **Is the prediction accurate?**
 We don't predict. We show evidence and say what can and cannot be concluded. Prediction of transition success only becomes credible after a back-test on real transitions. The Tata Motors HR contact put internal-move failure at about 10 to 15%, a baseline to beat.
 
+**Who did you actually talk to?**
+Three practitioners: an HR lead and the L&D head at Tata Motors, and an Associate CHRO. Plus a faculty mentor and two published case studies of internal mobility programmes. All at large firms, none yet in a GCC or fintech. Say this plainly; it is why the next 30 days are buyer interviews.
+
+**How do companies decide internal versus external today?**
+From the Tata Motors interviews: an internal job posting goes out first, then a panel decides (a technical expert, HR, and a neutral member). Someone with a 60 to 70% profile match can be developed into the role. When a skill is genuinely new, they compare the cost and time of training with hiring, and sometimes hire externally. So the comparison already happens, informally and once per role. VEKTOR makes it explicit, repeatable and comparable across the team.
+
+**Big companies already use AI for this. Why you?**
+They do, narrowly: the Tata Motors HR lead described an AI tool that ranks the top 10 of 150 to 160 internal applicants against criteria HR gives it. That shortlists applicants for an open vacancy. VEKTOR starts earlier, from the work that is changing, and also covers people who never applied. The same HR lead said the real gap is that rotation, succession and development data "should talk to each other".
+
+**Your own early research said companies want a readiness score. Why don't you give one?**
+It did: the March research concluded the gap was a score that predicts success in a new role. We chose not to ship one yet, because a score that has not been checked against real outcomes gives false confidence and is hard for an employee to challenge. We show evidence now, record what actually happens, and add prediction only once a back-test on real transitions supports it.
+
 **Who pays and how much?**
 Diagnostic of roughly 75K to 1.5L rupees, then an annual subscription per team. These price points are ideas, not tested. Year-1 ceiling is about 0.5 to 9 crore rupees at the extremes, realistically far lower.
 
@@ -49,7 +61,8 @@ Buyer and budget unclear. Data availability: HR systems hold titles, not behavio
 ## Things not to say
 
 - "Validated" about the problem or any assumption.
-- "6 to 8 interviews, every assumption validated." Notion shows about 3 interviews plus a faculty call.
+- "6 to 8 interviews, every assumption validated." Notion shows 3 practitioner interviews plus a faculty call.
+- "25% of decisions are subjective" as a direct quote. It comes from an AI-written summary of the Associate CHRO interview, with no notes behind it.
 - "IKEA made 1 billion euros." It was 1.3 billion euros, in FY22, for the whole remote channel, not only the reskilled staff.
 - "Zero layoffs at IKEA." The sources say staff were reskilled and redeployed, not that no one left.
 - LTV:CAC, gross margin and the earlier SOM figures. No data supports them.

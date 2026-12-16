@@ -3,97 +3,117 @@ import express from 'express';
 import path from 'node:path';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { CAPABILITIES, LEVELS } from '../shared/capabilities.js';
+import { CAPABILITIES } from '../shared/capabilities.js';
+import { managerView, orgOverview, transformationDetail, decisionsList, personDetail, listPeople, forecastData, findRole, costDefaultsFor, STATE, PEOPLE_BY_ID } from './domain.js';
+import { extractEvidence, taskImpact, transitionPlan, forecast, decisionMemo, ACTIVITY, isLive, compute } from './ai.js';
+import { providerStatus, activeProviders } from './llm.js';
+import { crawl, crawlStatus } from './crawl.js';
+import { readCache } from './cache.js';
+import { TRANSFORMATIONS, ACTIONS } from './data/org.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
-app.use(express.json({ limit: '50kb' }));
+app.use(express.json({ limit: '100kb' }));
 
-const IDS = new Set(CAPABILITIES.map((c) => c.id));
-const LEVEL_SET = new Set(LEVELS);
+const wrap = (fn) => (req, res) => Promise.resolve(fn(req, res)).catch((e) => {
+  console.error(e);
+  res.status(500).json({ error: 'Something went wrong on the server.' });
+});
+const notFound = (res, what) => res.status(404).json({ error: `${what} not found` });
 
-// Offline matcher: keyword hits only. It can never say "demonstrated"; a human must review.
-function offlineExtract(text) {
-  const sentences = text.split(/(?<=[.!?])\s+/);
-  const out = [];
-  for (const cap of CAPABILITIES) {
-    const hit = sentences.find((s) => cap.keywords.some((k) => s.toLowerCase().includes(k)));
-    if (hit) {
-      out.push({
-        capability_id: cap.id,
-        level: 'partial',
-        quote: hit.trim().slice(0, 160),
-        reasoning: 'Keyword match only. A person must review the source before this counts as evidence.',
-      });
-    }
-  }
-  return out;
-}
-
-const SYSTEM = `You extract capability EVIDENCE from short workplace notes about an employee.
-Rules:
-- Use only the capability ids provided. Return ONLY a JSON array, no prose, no code fences.
-- Each item: {"capability_id": string, "level": "demonstrated"|"partial"|"none", "quote": string, "reasoning": string}.
-- "demonstrated" requires concrete evidence of work actually done (a work sample, a project, a measured result). Participation, intent or a course alone is "partial".
-- "quote" must be copied verbatim from the note and be at most 20 words.
-- Never infer potential, personality, motivation or future success. Only describe what the note shows.
-- If the note gives no evidence for a capability, omit it. If nothing matches, return [].
-Capabilities:
-${CAPABILITIES.map((c) => `- ${c.id}: ${c.label}`).join('\n')}`;
-
-async function liveExtract(text, key) {
-  const model = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
-  const r = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: {
-      'x-api-key': key,
-      'anthropic-version': '2023-06-01',
-      'content-type': 'application/json',
-    },
-    body: JSON.stringify({
-      model,
-      max_tokens: 1200,
-      system: SYSTEM,
-      messages: [{ role: 'user', content: text }],
-    }),
-  });
-  if (!r.ok) throw new Error(`Anthropic API returned ${r.status}`);
-  const data = await r.json();
-  const raw = data?.content?.find((b) => b.type === 'text')?.text ?? '';
-  const match = raw.match(/\[[\s\S]*\]/);
-  if (!match) throw new Error('Model did not return a JSON array');
-  const parsed = JSON.parse(match[0]);
-  return parsed
-    .filter((e) => e && IDS.has(e.capability_id) && LEVEL_SET.has(e.level))
-    .map((e) => ({
-      capability_id: e.capability_id,
-      level: e.level,
-      quote: String(e.quote ?? '').slice(0, 200),
-      reasoning: String(e.reasoning ?? '').slice(0, 300),
-    }));
-}
-
-app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, live: Boolean(process.env.ANTHROPIC_API_KEY) });
+// ---------- Read API ----------
+app.get('/api/health', (_req, res) => res.json({ ok: true, live: isLive(), providers: providerStatus() }));
+app.get('/api/personas', (_req, res) => {
+  const all = Object.values(PEOPLE_BY_ID);
+  const employee = all.find((p) => p.spotlight && p.role === 'Senior Support Executive') ?? all[0];
+  const manager = PEOPLE_BY_ID[employee.managerId] ?? all.find((p) => p.grade >= 'L3');
+  res.json({ employee: { id: employee.id, name: employee.name, role: employee.role }, manager: { id: manager.id, name: manager.name, role: manager.role } });
+});
+app.get('/api/capabilities', (_req, res) => res.json({ capabilities: CAPABILITIES, actions: ACTIONS }));
+app.get('/api/org', (_req, res) => res.json(orgOverview()));
+app.get('/api/transformations', (_req, res) => res.json({ transformations: orgOverview().transformations }));
+app.get('/api/transformations/:id', (req, res) => {
+  const t = transformationDetail(req.params.id);
+  return t ? res.json(t) : notFound(res, 'Transformation');
+});
+app.get('/api/decisions', (_req, res) => res.json({ decisions: decisionsList() }));
+app.get('/api/people', (req, res) => res.json(listPeople(req.query)));
+app.get('/api/people/:id', (req, res) => {
+  const p = personDetail(req.params.id);
+  return p ? res.json(p) : notFound(res, 'Person');
+});
+app.get('/api/manager/:id', (req, res) => {
+  const v = managerView(req.params.id);
+  return v ? res.json(v) : notFound(res, 'Manager');
+});
+app.get('/api/forecast', (_req, res) => res.json({ ...forecastData(), live: readCache(), crawl: crawlStatus() }));
+app.post('/api/crawl', wrap(async (_req, res) => res.json(await crawl())));
+app.get('/api/activity', (_req, res) => res.json({ live: isLive(), providers: providerStatus(), runs: ACTIVITY }));
+app.get('/api/cost/:roleId', (req, res) => {
+  if (!findRole(req.params.roleId)) return notFound(res, 'Role');
+  const defaults = costDefaultsFor(req.params.roleId, req.query.person);
+  res.json({ defaults, result: compute(defaults) });
 });
 
-app.post('/api/extract', async (req, res) => {
+// ---------- Actions (in-memory demo state) ----------
+app.post('/api/moves', (req, res) => {
+  const { personId, roleId, status, by, note } = req.body ?? {};
+  const allowed = ['proposed', 'trial', 'released', 'declined-employee', 'declined-manager', 'withdrawn', 'accepted-employee'];
+  if (!PEOPLE_BY_ID[personId] || !findRole(roleId) || !allowed.includes(status)) return res.status(400).json({ error: 'personId, roleId and a valid status are required' });
+  STATE.moves[`${personId}:${roleId}`] = { status, by: by ?? 'HR', note: String(note ?? '').slice(0, 300), at: new Date().toISOString() };
+  res.json({ ok: true, move: STATE.moves[`${personId}:${roleId}`] });
+});
+
+app.post('/api/people/:id/interest', (req, res) => {
+  const p = PEOPLE_BY_ID[req.params.id];
+  if (!p) return notFound(res, 'Person');
+  const { interest } = req.body ?? {};
+  if (!['interested', 'open', 'not interested'].includes(interest)) return res.status(400).json({ error: 'invalid interest' });
+  p.interest = interest;
+  res.json({ ok: true, interest });
+});
+
+app.post('/api/people/:id/challenge', (req, res) => {
+  const p = PEOPLE_BY_ID[req.params.id];
+  if (!p) return notFound(res, 'Person');
+  const { capabilityId, message } = req.body ?? {};
+  const text = String(message ?? '').trim().slice(0, 600);
+  if (!CAPABILITIES.some((c) => c.id === capabilityId) || !text) return res.status(400).json({ error: 'capabilityId and message are required' });
+  const c = { id: `ch_${Date.now().toString(36)}`, capabilityId, message: text, status: 'Open, awaiting HR review', at: new Date().toISOString() };
+  p.challenges.unshift(c);
+  res.json({ ok: true, challenge: c });
+});
+
+// ---------- AI pipelines ----------
+app.post('/api/ai/extract', wrap(async (req, res) => {
   const text = String(req.body?.text ?? '').slice(0, 4000).trim();
   if (!text) return res.status(400).json({ error: 'text is required' });
-  const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) return res.json({ mode: 'offline', evidence: offlineExtract(text) });
-  try {
-    const evidence = await liveExtract(text, key);
-    return res.json({ mode: 'live', evidence });
-  } catch (e) {
-    console.error('live extract failed:', e.message);
-    return res.json({
-      mode: 'offline',
-      warning: `Live call failed (${e.message}). Showing the offline matcher instead.`,
-      evidence: offlineExtract(text),
-    });
-  }
-});
+  res.json(await extractEvidence(text));
+}));
+
+app.post('/api/ai/task-impact', wrap(async (req, res) => {
+  if (!TRANSFORMATIONS.some((t) => t.id === req.body?.transformationId)) return notFound(res, 'Transformation');
+  res.json(await taskImpact(req.body.transformationId));
+}));
+
+app.post('/api/ai/plan', wrap(async (req, res) => {
+  const { personId, roleId } = req.body ?? {};
+  if (!PEOPLE_BY_ID[personId] || !findRole(roleId)) return res.status(400).json({ error: 'personId and roleId are required' });
+  res.json(await transitionPlan(personId, roleId));
+}));
+
+app.post('/api/ai/forecast', wrap(async (_req, res) => res.json(await forecast())));
+
+app.post('/api/ai/decision-memo', wrap(async (req, res) => {
+  const { roleId, assumptions } = req.body ?? {};
+  if (!findRole(roleId)) return notFound(res, 'Role');
+  const clean = assumptions && typeof assumptions === 'object'
+    ? Object.fromEntries(Object.entries(assumptions).filter(([, v]) => Number.isFinite(Number(v))).map(([k, v]) => [k, Number(v)]))
+    : undefined;
+  res.json(await decisionMemo(roleId, clean));
+}));
+
+app.use('/api', (_req, res) => res.status(404).json({ error: 'Unknown API route' }));
 
 const dist = path.join(__dirname, '..', 'dist');
 if (fs.existsSync(dist)) {
@@ -101,7 +121,12 @@ if (fs.existsSync(dist)) {
   app.get('*', (_req, res) => res.sendFile(path.join(dist, 'index.html')));
 }
 
-const port = Number(process.env.PORT) || 8787;
-app.listen(port, () => {
-  console.log(`VEKTOR API on http://localhost:${port}  (live Claude call: ${process.env.ANTHROPIC_API_KEY ? 'ON' : 'OFF - offline matcher'})`);
-});
+export default app; // Vercel runs this app as a serverless function (api/index.js)
+
+if (!process.env.VERCEL) {
+  // In dev (--api) the API always uses API_PORT or 8787, so a PORT meant for the web server cannot collide with it.
+  const port = Number(process.env.API_PORT) || (process.argv.includes('--api') ? 8787 : Number(process.env.PORT) || 8787);
+  app.listen(port, () => {
+    console.log(`VEKTOR API on http://localhost:${port}  (live AI: ${isLive() ? activeProviders().map((p) => p.label).join(' -> ') : 'OFF, offline pipelines'})`);
+  });
+}

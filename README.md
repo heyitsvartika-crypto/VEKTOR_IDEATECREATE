@@ -10,7 +10,7 @@ Needs Node 18 or newer.
 
 ```bash
 npm install
-cp .env.example .env      # optional: add your own ANTHROPIC_API_KEY for the live Claude call
+cp .env.example .env      # then paste your free keys (see below)
 npm run dev               # UI on http://localhost:5173, API on http://localhost:8787
 ```
 
@@ -20,22 +20,43 @@ Production-style run (one server, one port):
 npm run build && npm start   # http://localhost:8787
 ```
 
-## API keys
+## Deploy to Vercel
 
-Keys live only in `.env` on your machine and are read by the server. The browser never sees them. `.env` is gitignored. Never paste a key into code, an issue or a chat.
+1. vercel.com → Add New → Project → import this GitHub repo. Vercel reads `vercel.json`; keep the defaults.
+2. Before deploying, open Environment Variables and add the same keys as your `.env` (at least `GROQ_API_KEY` and `GEMINI_API_KEY`; add the Adzuna keys for "Crawl now").
+3. Deploy. The pages are served as a static site and `/api` runs as one serverless function (`api/index.js`).
 
-With no key the "Live evidence extract" tab runs an offline keyword matcher, so the demo works anywhere. With a key it calls Claude and returns evidence with verbatim quotes.
+Limits of the hosted demo:
+- Changes made while clicking through (moves, approvals, the AI run log, a new crawl) live in memory and reset when Vercel restarts the function. Record a walkthrough in one sitting.
+- The Forecast page starts from a saved crawl in `server/data/signals-snapshot.json`. Refresh it by running "Crawl now" locally and copying `.cache/signals.json` over it.
 
-## What is in the prototype
+## AI and API keys (all free)
 
-| Tab | What it shows |
+Every AI step runs on free models, tried in order: Groq (fastest), then Google Gemini, then OpenRouter's free models. With no key, each step returns a built-in offline result in the same shape, so the demo never breaks. The full plan is in [docs/AI_PLAN.md](docs/AI_PLAN.md).
+
+| Key in `.env` | Where to get it | Needed for |
+| --- | --- | --- |
+| `GEMINI_API_KEY` | aistudio.google.com | Live AI (main model) |
+| `GROQ_API_KEY` | console.groq.com | Live AI (fast backup) |
+| `OPENROUTER_API_KEY` | openrouter.ai | Live AI (second backup, optional) |
+| `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` | developer.adzuna.com | Live job postings in the forecast crawl |
+| `OPENALEX_API_KEY` | openalex.org/settings/api | Optional; research counts work without it |
+
+Keys live only in `.env` on your machine and are read by the server; the browser never sees them. `.env` is gitignored. Never paste a key into code, an issue or a chat. The dev server restarts by itself when you save `.env`.
+
+## What is in the platform
+
+| Area | What it shows |
 | --- | --- |
-| 1 Work changes | Which tasks disappear, change or appear when AI arrives in one team |
-| 2 Talent evidence | Demonstrated / partial / no evidence per capability, with source and date. No potential score |
-| 3 Transition plan | Development path, supervised trial, release plan, and stop conditions |
-| 4 Internal vs external | Total cost of capability and time to productive capability, every assumption editable |
-| Live evidence extract | The one live AI step: manager note in, evidence out |
-| Pitch | The pitch deck, rendered from `src/pitch/slides.js` |
+| Overview | KPIs, active transformations, decisions due, internal bench per capability, forecast alerts |
+| Transformations | Work changes (AI re-analysis), roles and evidence matrix, willingness, decision with cost model and AI memo |
+| People / person | Directory, evidence profile, fit with new roles, AI transition plan |
+| Decisions | Build, buy or hybrid per role |
+| Forecast | Live crawl (OpenAlex research, Hacker News, Adzuna postings) plus AI forecast; synthetic mode for patents and funding |
+| Evidence intake | Notes in, structured evidence out (AI) |
+| AI pipeline | Every AI run with provider, model, latency and tokens |
+| Manager / Employee views | Release requests; own evidence, challenges, interest |
+| Investor pitch | Rendered from `src/pitch/slides.js` |
 
 All people, companies and numbers in the demo are invented. Nothing is a real customer.
 
