@@ -1,0 +1,160 @@
+// EDIT THIS FILE to update the pitch. The Pitch tab renders it directly.
+// status: 'evidenced' | 'hypothesis' | 'needs-data'. Be honest: investors will probe every slide.
+// Last revised: 16 Dec 2026. See docs/EVIDENCE_LEDGER.md for where each number comes from.
+
+export const STATUS_LABEL = {
+  evidenced: 'Backed by a source',
+  hypothesis: 'Hypothesis to test',
+  'needs-data': 'Needs customer data',
+};
+
+export const SLIDES = [
+  {
+    id: 'title',
+    title: 'VEKTOR',
+    kicker: 'Workforce transition intelligence',
+    points: [
+      'Helps companies find the people they already have who could become the people they will need next.',
+      'Starts when AI changes a team’s work: what changes, who has evidence for the new work, and is redeploying better than hiring?',
+    ],
+    status: 'hypothesis',
+    note: 'One sentence a non-HR person can repeat.',
+    sources: [],
+  },
+  {
+    id: 'problem',
+    title: 'The problem',
+    kicker: 'Companies know today’s jobs. They cannot see who could do tomorrow’s work.',
+    points: [
+      'AI automates part of a team’s tasks and creates new ones: reviewing AI answers, maintaining knowledge, advising customers.',
+      'HR systems record titles and training completions. The real knowledge of what people can do sits with managers.',
+      'So the default is to hire from outside, even when the capability may already be inside.',
+    ],
+    status: 'hypothesis',
+    note: 'Supported by 3 interviews on internal moves (Tata Motors HR, Tata Motors L&D, an Associate CHRO). Not yet tested with a team facing AI change. Do not call it validated.',
+    sources: [],
+  },
+  {
+    id: 'why-now',
+    title: 'Why now',
+    kicker: 'Three signals point the same way',
+    points: [
+      'India GCCs: AI and data show a 36 to 40% supply-demand gap (Quess, Q1 FY27), and an estimated 25 to 40% of GCC roles are already filled by moving people internally.',
+      'IKEA (Ingka): its AI assistant resolved about 47% of enquiries; 8,500 call-centre co-workers were reskilled into remote design advisers; that channel made €1.3B in FY22, 3.3% of revenue. (The whole channel, not only the reskilled staff.)',
+      'Internal mobility fails on incentives, not only visibility: 75% of managers at a 200,000-employee German manufacturer acknowledged talent hoarding (Haegele, American Economic Review).',
+    ],
+    status: 'evidenced',
+    note: 'Quess figures are from press coverage of the report; read the report itself before quoting it further.',
+    sources: [
+      { label: 'YourStory on the Quess report', url: 'https://yourstory.com/enterprise-story/2026/07/indias-gccs-internal-ai-reskilling-talent-shortage-quess-report' },
+      { label: 'Business Today on Quess', url: 'https://www.businesstoday.in/jobs/story/indias-gccs-face-a-40-ai-skills-gap-why-theyre-building-talent-from-within-instead-of-just-hiring-543090-2026-07-15' },
+      { label: 'Ingka Group on Billie', url: 'https://www.ingka.com/?p=157577' },
+      { label: 'Reuters via RTE on the 3.3% share', url: 'https://www.rte.ie/news/business/2023/0613/1388839-ikea-to-hand-more-customers-queries-to-ai-bot-billie' },
+      { label: 'AEA on talent hoarding', url: 'https://www.aeaweb.org/research/talent-hoarding-organizations-germany' },
+    ],
+  },
+  {
+    id: 'wedge',
+    title: 'The first product: one transformation, one decision',
+    kicker: 'Not a forecast of the whole future. A plan for one AI-driven change.',
+    points: [
+      '1. Map which tasks disappear, change or appear in one team.',
+      '2. Turn the new work into required capabilities.',
+      '3. Show who has demonstrated, partial or no evidence for each, with sources.',
+      '4. Draft a transition path and a supervised trial.',
+      '5. Compare internal transition with external hire on total cost and time to productive capability.',
+      '6. Track what actually happened and improve the method.',
+    ],
+    status: 'hypothesis',
+    note: 'Entry point A (transition intelligence). Anticipating emerging skills across the company is the later phase, once there is outcome data.',
+    sources: [],
+  },
+  {
+    id: 'service',
+    title: 'What a customer gets in 30 days',
+    kicker: 'A service first, software later',
+    points: [
+      'Week 1: pick one team and 3 to 5 target roles with the business owner.',
+      'Week 2: task and capability map, validated in a workshop.',
+      'Week 3: evidence review from read-only HR data plus manager and employee input.',
+      'Week 4: transition plan, internal-versus-external comparison, and a decision workshop.',
+    ],
+    status: 'needs-data',
+    note: 'Pricing idea from the Concept Note: ₹75K to ₹1.5L for the diagnostic. Untested. The first buyer conversation should test exactly this.',
+    sources: [],
+  },
+  {
+    id: 'evidence',
+    title: 'Evidence, not a potential score',
+    kicker: 'We show what is demonstrated. We do not predict people.',
+    points: [
+      'Each capability is marked demonstrated, partial or no evidence yet, with the source and date.',
+      'Every recommendation says what we can and cannot conclude.',
+      'The employee sees and can challenge their profile; a manager and the employee both decide.',
+      'Supervised trial assignments come before any permanent move.',
+    ],
+    status: 'hypothesis',
+    note: 'Deliberately drops the earlier PLAID / BTI / LVT scoring ideas until a back-test on real transitions exists.',
+    sources: [],
+  },
+  {
+    id: 'competition',
+    title: 'Competition: the overlap is real',
+    kicker: 'Skills intelligence and talent marketplaces already exist',
+    points: [
+      'Fuel50 combines skills intelligence with a talent marketplace; it was acquired by Phoenix Education Partners (reported Sept 2026; reported price figures conflict).',
+      'Eightfold: talent intelligence; one third-party review puts it at $7 to $10 per employee per month with a practical floor near 2,000 employees.',
+      'Gloat: an enterprise marketplace; press reports say some customers did not renew its flagship product.',
+      'VEKTOR’s angle: start from a transformation event, deliver a decision in 30 days on top of the HR stack the customer already owns, and compare internal with external on total cost of capability.',
+    ],
+    status: 'hypothesis',
+    note: 'Biggest open risk: a customer may already own software that covers most of this. Stage 2 of the research plan is to ask them.',
+    sources: [
+      { label: 'Fuel50 acquisition (People Matters)', url: 'https://www.peoplematters.in/amp/news/funding-and-investment/fuel50-appoints-jo-mills-as-ceo-following-acquisition-by-phoenix-education-partners-52669' },
+      { label: 'Eightfold review (fast.io)', url: 'https://fast.io/resources/eightfold-ai-review-2026/' },
+      { label: 'Gloat on CB Insights', url: 'https://www.cbinsights.com/company/workey' },
+    ],
+  },
+  {
+    id: 'incentives',
+    title: 'Why people will actually move',
+    kicker: 'Talent hoarding is a design constraint, not an afterthought',
+    points: [
+      'The trigger is a business transformation with a budget owner, not a voluntary marketplace.',
+      'Managers: backfill funded from the transformation budget; credit for people who move into priority roles.',
+      'Employees: see their own profile, choose whether to pursue a move, and get a supervised trial first.',
+      'Advisory only. A person decides, and a person can overrule.',
+    ],
+    status: 'hypothesis',
+    note: 'The incentive design is untested. Make it the focus of the first pilot.',
+    sources: [],
+  },
+  {
+    id: 'model',
+    title: 'Business model',
+    kicker: 'Service to prove value, then software',
+    points: [
+      'Phase 0: paid 30-day diagnostic.',
+      'Phase 1: annual subscription per team or transformation once the diagnostic repeats.',
+      'Later: outcome-linked fee per verified transition.',
+      'Year-1 ceiling check: 15 to 25 clients at ₹3L to ₹35L a year is ₹0.45 Cr to ₹8.75 Cr at the extremes. Realistic year-1 revenue is far lower.',
+    ],
+    status: 'needs-data',
+    note: 'Replaces the earlier ₹50L to ₹30Cr SOM, which the client count cannot reach. No LTV:CAC or margin figures until there is data.',
+    sources: [],
+  },
+  {
+    id: 'traction',
+    title: 'Where we are and what we do next',
+    kicker: 'Honest status',
+    points: [
+      'Have: interviews on internal moves, faculty guidance, a working prototype on demo data, a verified evidence base for the why-now.',
+      'Do not have yet: buyer interviews in GCC or IT firms, a pilot, a back-test of the method, a technical co-founder.',
+      'Next 30 days: 15 to 20 problem interviews, one manual pilot with a real team, and a willingness-to-pay test.',
+      'The ask: [fill in before the meeting].',
+    ],
+    status: 'needs-data',
+    note: 'Replace the ask before tomorrow. State clearly what you want from these two investors.',
+    sources: [],
+  },
+];
