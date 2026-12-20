@@ -9,6 +9,7 @@ import { extractEvidence, taskImpact, transitionPlan, forecast, decisionMemo, AC
 import { providerStatus, activeProviders } from './llm.js';
 import { crawl, crawlStatus } from './crawl.js';
 import { readCache } from './cache.js';
+import { AGENTS, runWorkflow, decideDraft } from './agents.js';
 import { TRANSFORMATIONS, ACTIONS } from './data/org.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -112,6 +113,28 @@ app.post('/api/ai/decision-memo', wrap(async (req, res) => {
     : undefined;
   res.json(await decisionMemo(roleId, clean));
 }));
+
+// ---------- Agent workflow ----------
+app.get('/api/agents', (_req, res) => res.json({ agents: AGENTS, last: STATE.agentRun ?? null, transformations: TRANSFORMATIONS.map((t) => ({ id: t.id, title: t.title })) }));
+// Streams one JSON event per line while the six agents run, so progress shows live (and works on serverless hosts).
+app.post('/api/agents/run', async (req, res) => {
+  const { transformationId = 'tr-cs' } = req.body ?? {};
+  if (!TRANSFORMATIONS.some((t) => t.id === transformationId)) return notFound(res, 'Transformation');
+  res.setHeader('content-type', 'application/x-ndjson; charset=utf-8');
+  res.setHeader('cache-control', 'no-cache, no-transform');
+  res.setHeader('x-accel-buffering', 'no');
+  res.flushHeaders?.();
+  const emit = (e) => res.write(JSON.stringify(e) + '\n');
+  try { await runWorkflow(transformationId, emit); } catch (e) { console.error(e); emit({ type: 'error', error: e.message }); }
+  res.end();
+});
+app.post('/api/agents/drafts/:id', (req, res) => {
+  const { decision } = req.body ?? {};
+  if (!['approve', 'reject'].includes(decision)) return res.status(400).json({ error: 'decision must be approve or reject' });
+  const d = decideDraft(req.params.id, decision);
+  if (!d) return notFound(res, 'Draft (run the agents again: drafts live in server memory)');
+  res.json(d);
+});
 
 app.use('/api', (_req, res) => res.status(404).json({ error: 'Unknown API route' }));
 

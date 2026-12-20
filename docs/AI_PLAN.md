@@ -81,3 +81,21 @@ TAVILY_API_KEY=        # tavily.com (optional)
 ```
 
 Minimum to start: `GEMINI_API_KEY` and `GROQ_API_KEY`. Everything else has a keyless fallback.
+
+
+## Agent workflow (built)
+
+`server/agents.js` runs the six-agent design from the pitch (MOX-SAF) on the free model layer. `POST /api/agents/run` streams one JSON event per line while it runs; the Agents page shows it live.
+
+| # | Agent | What it does | AI calls |
+|---|---|---|---|
+| 1 | Signal scout | Reads the latest crawl (OpenAlex, Hacker News, Adzuna) and rates each cluster's relevance to this change | 1 |
+| 2 | Forecaster | Runs the capability forecast; marks the clusters that matter here | 1 |
+| 3 | Capability mapper | Work change map (AI) plus the internal bench per new role (computed: strong evidence, willing) | 1 |
+| 4 | Roadmap planner | Decision memo per role, and a transition plan for the strongest willing candidate | up to 6 |
+| 5 | Challenger | Rule checks (stale or self-reported evidence, consent, manager release, seat coverage) plus an AI review against the facts. Memos with a high-severity challenge go back to the planner once | 1 + revisions |
+| 6 | Communicator | Drafts HR, manager and employee messages with name placeholders; names are filled in on the server after the AI call. A person approves or rejects each | 1 |
+
+A full run is about 13 calls and 35–45 seconds. When a free tier rate-limits, the call moves to the next provider; if every provider asks for a short wait, the server waits once and retries.
+
+Next steps: run the workflow on a schedule or after each crawl, keep runs in a small database instead of memory, and let the Challenger re-run plans as well as memos.

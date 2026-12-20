@@ -2,10 +2,11 @@ import { Component, createContext, useContext, useEffect, useState } from 'react
 import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu';
 import {
-  LayoutDashboard, Workflow, Users, Scale, TrendingUp, FileSearch, Activity, Presentation, Search,
+  Bot, LayoutDashboard, Workflow, Users, Scale, TrendingUp, FileSearch, Activity, Presentation, Search,
   ChevronsUpDown, Check, Sparkles, CloudOff, Building2, UserRound, Briefcase, ShieldCheck, Bell, Database, Menu,
 } from 'lucide-react';
 import { api } from '../lib/api.js';
+import { TourPanel, TourButton, TourNudge, useTour } from './Tour.jsx';
 import { cx, Badge, Tip } from '../lib/ui.jsx';
 
 const AppCtx = createContext(null);
@@ -25,6 +26,7 @@ const NAV = {
     { to: '/people', label: 'People', icon: Users },
     { to: '/decisions', label: 'Decisions', icon: Scale },
     { section: 'Intelligence' },
+    { to: '/agents', label: 'Agent workflow', icon: Bot, tag: 'New' },
     { to: '/forecast', label: 'Forecast', icon: TrendingUp, tag: 'Preview' },
     { to: '/intake', label: 'Evidence intake', icon: FileSearch },
     { to: '/pipeline', label: 'AI pipeline', icon: Activity },
@@ -216,6 +218,7 @@ function Topbar() {
         <Tip content="Fictional company and generated people. Signals on the Forecast page are synthetic.">
           <span className="hidden h-8 items-center gap-1.5 whitespace-nowrap rounded-lg bg-amber-50 sm:inline-flex px-2.5 text-xs font-medium text-amber-800 ring-1 ring-inset ring-amber-200"><Database size={13} /> Demo data</span>
         </Tip>
+        <TourButton />
         <LivePill />
         <button className="btn-ghost size-8 p-0" aria-label="Notifications"><Bell size={16} /></button>
         <PersonaSwitcher />
@@ -241,9 +244,10 @@ class PageBoundary extends Component {
 
 export default function Shell({ children }) {
   const { pathname } = useLocation();
+  const tour = useTour();
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
   return (
-    <div className="flex min-h-full">
+    <div className={cx('flex min-h-full transition-[padding] duration-300', tour.open && 'pb-[52vh] lg:pb-0 lg:pr-[400px]')}>
       <Sidebar />
       <div className="flex min-w-0 flex-1 flex-col">
         <Topbar />
@@ -251,6 +255,8 @@ export default function Shell({ children }) {
           <div className="fade-up"><PageBoundary>{children}</PageBoundary></div>
         </main>
       </div>
+      <TourPanel />
+      <TourNudge />
     </div>
   );
 }
