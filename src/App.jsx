@@ -10,6 +10,7 @@ import Decisions from './views/Decisions.jsx';
 import Forecast from './views/Forecast.jsx';
 import Intake from './views/Intake.jsx';
 import Pipeline from './views/Pipeline.jsx';
+import Agents from './views/Agents.jsx';
 import Manager from './views/Manager.jsx';
 import Employee from './views/Employee.jsx';
 import Pitch from './views/Pitch.jsx';
@@ -29,6 +30,7 @@ export default function App() {
             <Route path="/forecast" element={<Forecast />} />
             <Route path="/intake" element={<Intake />} />
             <Route path="/pipeline" element={<Pipeline />} />
+            <Route path="/agents" element={<Agents />} />
             <Route path="/manager" element={<Manager />} />
             <Route path="/me" element={<Employee />} />
             <Route path="/pitch" element={<Pitch />} />

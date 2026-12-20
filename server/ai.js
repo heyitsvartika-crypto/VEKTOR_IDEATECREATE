@@ -251,7 +251,7 @@ const MemoSchema = z.object({
   assumptions_to_check: z.array(z.string()),
 });
 
-export function decisionMemo(roleId, assumptions) {
+export function decisionMemo(roleId, assumptions, feedback) {
   const r = findRole(roleId);
   const t = TRANSFORMATIONS.find((x) => x.id === r.transformationId);
   const a = { ...costDefaultsFor(roleId), ...(assumptions ?? {}) };
@@ -289,7 +289,7 @@ export function decisionMemo(roleId, assumptions) {
 Required capabilities: ${r.needs.map(capLabel).join(', ')}.
 Internal bench: ${ranked.length} people in the team; ${strong.length} with strong evidence (at least ${Math.ceil(r.needs.length * 0.6)} demonstrated); of those ${willing.length} interested or open; ${releasable.length} with a supportive manager.
 Cost model assumptions (INR, editable by the user): ${JSON.stringify(a)}
-Cost model result: internal expected total ${Math.round(cost.internal.total)} INR, ${cost.internal.timeToProductive} months to productive; external expected total ${Math.round(cost.external.total)} INR, ${cost.external.timeToProductive} months to productive.`,
+Cost model result: internal expected total ${Math.round(cost.internal.total)} INR, ${cost.internal.timeToProductive} months to productive; external expected total ${Math.round(cost.external.total)} INR, ${cost.external.timeToProductive} months to productive.${feedback?.length ? `\n\nAn independent reviewer challenged the previous draft. Address each point, or say plainly that the data cannot settle it:\n- ${feedback.join('\n- ')}` : ''}`,
     schema: MemoSchema,
     offline,
   });

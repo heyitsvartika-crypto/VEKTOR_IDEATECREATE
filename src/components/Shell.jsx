@@ -2,7 +2,7 @@ import { Component, createContext, useContext, useEffect, useState } from 'react
 import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu';
 import {
-  LayoutDashboard, Workflow, Users, Scale, TrendingUp, FileSearch, Activity, Presentation, Search,
+  Bot, LayoutDashboard, Workflow, Users, Scale, TrendingUp, FileSearch, Activity, Presentation, Search,
   ChevronsUpDown, Check, Sparkles, CloudOff, Building2, UserRound, Briefcase, ShieldCheck, Bell, Database, Menu,
 } from 'lucide-react';
 import { api } from '../lib/api.js';
@@ -25,6 +25,7 @@ const NAV = {
     { to: '/people', label: 'People', icon: Users },
     { to: '/decisions', label: 'Decisions', icon: Scale },
     { section: 'Intelligence' },
+    { to: '/agents', label: 'Agent workflow', icon: Bot, tag: 'New' },
     { to: '/forecast', label: 'Forecast', icon: TrendingUp, tag: 'Preview' },
     { to: '/intake', label: 'Evidence intake', icon: FileSearch },
     { to: '/pipeline', label: 'AI pipeline', icon: Activity },

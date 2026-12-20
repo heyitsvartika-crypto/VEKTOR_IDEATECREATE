@@ -157,8 +157,9 @@ export const isLive = () => activeProviders().length > 0;
  * Ask for JSON matching `schema`. Returns { data, provider, model, inputTokens, outputTokens, attempts }.
  * Throws only if every configured provider fails.
  */
-export async function generate({ system, prompt, schema }) {
+export async function generate({ system, prompt, schema }, pass = 0) {
   const attempts = [];
+  let retryAfter = null; // seconds a rate-limited provider asked us to wait
   for (const p of activeProviders()) {
     for (let tryNo = 0; tryNo < 2; tryNo++) {
       try {
@@ -168,10 +169,20 @@ export async function generate({ system, prompt, schema }) {
       } catch (e) {
         const msg = e instanceof z.ZodError ? 'output did not match the schema' : e.message;
         attempts.push(`${p.label}: ${msg}`);
+        const wait = /429|rate limit/i.test(msg) && Number(msg.match(/try again in ([\d.]+)s/i)?.[1] ?? 6);
+        if (wait && wait <= 12) retryAfter = Math.max(retryAfter ?? 0, wait);
         console.warn(`[llm] ${p.label} failed: ${msg}`);
         if (!(e instanceof z.ZodError) && !(e instanceof SyntaxError) && !/JSON/.test(msg)) break; // network/limit errors: next provider
       }
     }
+  }
+  // Free tiers limit tokens per minute. If a provider asked for a short wait, wait once and try the chain again.
+  if (pass === 0 && retryAfter) {
+    await new Promise((r) => setTimeout(r, (retryAfter + 0.5) * 1000));
+    try {
+      const out = await generate({ system, prompt, schema }, 1);
+      return { ...out, attempts: [...attempts, `waited ${Math.ceil(retryAfter)}s for a rate limit`, ...out.attempts] };
+    } catch (e) { attempts.push(...(e.attempts ?? [e.message])); }
   }
   const err = new Error(attempts.join(' | ') || 'No AI provider configured');
   err.attempts = attempts;

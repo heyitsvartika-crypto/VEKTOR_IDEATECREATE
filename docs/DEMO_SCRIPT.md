@@ -1,61 +1,73 @@
-# VEKTOR prototype walkthrough
+# VEKTOR product explainer
 
-Two cuts from one recording:
+A recorded walkthrough of the live prototype, played straight after **Slide 6, Introducing Vektor**.
 
-- **In-pitch cut (75–90 s)**, played between Slide 7 and Slide 8, with a 10 s forecast clip at Slide 10.
-- **Standalone explainer (about 3 min)** for follow-up emails and the deck appendix.
+- Live site: https://vektor-ideatecreate.vercel.app (public link; the long `…-gr8qh1afb-…` link asks viewers to log in to Vercel, so never share that one)
+- Length: **2 min 15 s**, 8 scenes
+- Style: Apple-like. White title cards, one idea per shot, slow zooms, calm voiceover, no visible mouse hunting
 
-## Where the demo goes in the 7-minute pitch
+## 1. Where it sits in the pitch
 
-| Pitch moment | What to show | Length | Why here |
-|---|---|---|---|
-| Slide 4 (the 200-person customer team) | Nothing; say "I'll show you this team in a minute" | 0 s | Sets up the demo with the same example |
-| **After Slide 7** (service + platform) | Main demo: scenes 1–6 below | 75–90 s | The audience has just heard what the platform does; now they see it |
-| Slide 8 (technical foundations) | Hold on the "What this cannot tell you" box and the AI pipeline page | 5–10 s | Shows the "make uncertainty visible" idea in the product today |
-| **Slide 10** (forecasting) | Forecast page with a live crawl | 10–15 s | Proves the signals are real, and labels forecasting as phase 2 |
+| Pitch moment | What happens |
+|---|---|
+| Slide 4 | Plant the example: "a 200-person customer operations team". The video uses the same team. |
+| Slide 6 | End on: *"Let me show you what that looks like."* Play the video. |
+| **Explainer video** | 2 min 15 s, below |
+| Slide 7 | Open with: *"What you just saw is the platform layer. Behind it sits a service…"* Cut the platform paragraph (the video showed it). |
+| Slide 8 | Say: *"You saw a small version of the Challenger idea: every plan says what it cannot tell you."* |
+| Slide 10 | Optional 10 s still of the Forecast page, or just say "you saw the live signal crawl". |
 
-To keep within 7 minutes, cut about 20 s from Slides 3 and 9 (both repeat ideas the demo shows).
+**Keeping to 7 minutes.** The video takes about 2 minutes, so the spoken script has to lose roughly the same. Suggested cuts:
+- Slide 1: keep the hackathon question; shorten the background to two sentences.
+- Slide 3: name the four breakdowns in one line each. The video walks through them.
+- Slide 7: drop the platform paragraph.
+- Slide 9: keep the "unit of decision" sentence and the staged moat; drop the rest.
 
-Two things in the script that the prototype does not show yet: **PLAID** and the **Challenger agent**. Either describe them as directions (as the script already does), or add a Challenger view before recording.
+Read the script aloud with a timer after cutting.
 
-## Scenes (in-pitch cut)
+## 2. The video, scene by scene
 
-Spoken line, then what is on screen. Record at 1920×1080, browser zoom 110%, light mode, cursor highlight on.
+The story follows the four breakdowns from Slide 3, then the decision. Each scene has a **title card** (2 s, white, large black text), then the **screen**, with the **voiceover** over it.
 
-1. **"This is a 200-person support team rolling out an AI assistant."**
-   Overview → click *Open live diagnostic*. Hold 2 s on the four-week stepper.
-2. **"First, how the work changes: which tasks disappear, change or appear."**
-   *Work changes* tab → click *Re-analyse with AI*. Let the bars redraw; hover one emerging task.
-3. **"Then, who already has evidence for the new work. Evidence, not a score."**
-   *Roles and evidence* → *AI Conversation Quality Analyst*. Toggle *Interested or open only*.
-4. **"For one person: what's proven, what's missing, and the smallest path to the role."**
-   Click the first row → drawer → *Draft plan*. Scroll to the trial and "What this cannot tell you".
-5. **"The manager and the employee both have to agree."**
-   Switch persona to Line manager → *Agree to release*. Switch to Employee → the trial invitation.
-6. **"And the decision: develop, hire, or both, with every assumption visible."**
-   *Decision* tab → the two cost totals → *Write memo*.
+| # | Title card | Time | What to click (live site) | Voiceover |
+|---|---|---|---|---|
+| 0 | **When work changes.** | 0:00–0:10 | Overview page, still. Slow zoom to "Active transformations". | "A 200-person support team is rolling out an AI assistant. Some work will disappear. New work will appear. The question is who does it." |
+| 1 | **See the work.** | 0:10–0:28 | Click **Open live diagnostic** → tab **Work changes** → click **Re-analyse with AI**. Hold as the bars update. Hover *Review and correct AI assistant conversations*. | "VEKTOR maps which tasks shrink, which change, and which are new. Here, AI re-reads the team's workshop estimates in a few seconds. Routine queries fall; reviewing the AI's own conversations becomes real work." |
+| 2 | **See your people.** | 0:28–0:50 | Tab **Roles and evidence** → role card **AI Conversation Quality Analyst** → toggle **Interested or open only**. Slow pan across the matrix. | "For each new role, VEKTOR shows who already has evidence for the work: demonstrated, partial, or none, with the source and date. People are listed, never scored. And only people who are open to a move are shown." |
+| 3 | **See the path.** | 0:50–1:15 | Click **Zoya Pandey** → drawer opens → **Draft plan**. Scroll to the supervised trial, then stop on **What this cannot tell you**. | "For one person: what is proven, what is missing, and the smallest path to the role. Real work, not just courses, and a supervised trial. Every plan also says what it cannot tell you. Uncertainty stays visible." |
+| 4 | **Everyone agrees.** | 1:15–1:38 | Top-right switcher → **Line manager** → **Agree to release**. Switcher → **Employee** → show the trial invitation and the line "You see exactly what HR sees about you". | "A move only happens when people agree. The manager sees the request and can release on a date. The employee sees exactly what HR sees, can challenge any evidence, and decides whether to try." |
+| 5 | **Decide.** | 1:38–1:58 | Switcher → **HR leader** → Transformations → Customer Support → tab **Decision** → **Write memo**. Zoom on the two cost totals, then the memo. | "Finally, the decision: develop, hire, or both. Cost and time to a productive person, side by side, with every assumption editable. AI drafts the memo. People make the call." |
+| 6 | **See what's next.** | 1:58–2:08 | Sidebar **Forecast**. Show the research line rising and **What employers are hiring for right now**. | "Live public signals show which capabilities are forming before they reach your job descriptions." |
+| 7 | **Powered by AI. Decided by people.** | 2:08–2:15 | Sidebar **AI pipeline**: the run log. Fade to white, then the VEKTOR logo. | "Start with the people you already have." |
 
-Forecast clip for Slide 10: Forecast → *Crawl now* (pre-crawl so it is instant) → live research and Hacker News lines → "What employers are hiring for right now".
+Notes for accuracy on stage:
+- All people, the company and its numbers are invented. The research counts, Hacker News stories and job postings on the Forecast page are real, crawled on 16 Dec 2026.
+- The AI is real (free models: Groq, with Gemini as backup). Names are never sent to the AI.
+- PLAID and the six-agent design are not in the prototype. Keep describing them as directions, as Slide 8 already does.
 
-## Standalone explainer (about 3 min, premium style)
+## 3. How to make it look premium
 
-Look: white background, black type, one idea per shot, slow 1.05× push-in on each screen, 0.4 s cross-dissolves, no cursor wiggle, captions in Inter at 48 px, soft piano bed at −24 dB.
+**Record (Windows)**
+1. Use OBS Studio (free): Display Capture, 1920×1080, 60 fps, MP4. Or `Win + Alt + R` for a quick take.
+2. Chrome, full screen (F11), zoom 110%, light mode, bookmarks bar hidden, no other tabs.
+3. Record **each scene as its own clip**. Easier to retake, and a server restart between clips does not matter.
+4. Move the mouse slowly and pause one second before each click.
+5. Before recording, click through everything once so AI answers are warm and fast.
 
-| # | Title card (large type) | Screen | Voiceover |
-|---|---|---|---|
-| 0 | **When work changes.** | Black → logo | "AI is changing the work inside every role." |
-| 1 | **See the change.** | Work changes chart | "VEKTOR maps which tasks disappear, change and emerge." |
-| 2 | **See your people.** | Evidence matrix | "It shows who already has evidence for the new work. No scores. Just proof." |
-| 3 | **See the path.** | Person drawer + plan | "For each person: the gap, the plan and a supervised trial." |
-| 4 | **Everyone agrees.** | Manager → Employee | "Managers release. Employees choose. Nobody is moved by an algorithm." |
-| 5 | **Decide.** | Cost comparison + memo | "Develop, hire or both, with the cost and time side by side." |
-| 6 | **See what's next.** | Forecast, live crawl | "Live signals show which capabilities are forming before you need them." |
-| 7 | **Powered by AI. Decided by people.** | AI pipeline log | "Every AI step is logged and explained." |
-| 8 | **VEKTOR** | Logo | "Start with the people you already have." |
+**Edit** (CapCut desktop or DaVinci Resolve, both free)
+- Title cards: white background, black text in Inter Semibold, about 90 px, centred, 2 s each.
+- Zoom: 100% → 110% slow push on every screen; zoom to 140% on the thing being described (the cost totals, the "cannot tell you" box).
+- Transitions: 0.4 s cross-dissolve only. No slides or spins.
+- Captions: the voiceover lines as subtitles, white with a soft shadow, bottom centre.
+- Music: soft piano or ambient, about −24 dB under the voice. CapCut and YouTube Audio Library have free tracks.
+- Ending: white, then the VEKTOR wordmark for 2 s.
 
-## Before you record
+**Voiceover**
+- Record it separately, after the edit, in a quiet room with your phone 20 cm away. Read slowly; leave a breath between scenes.
+- Your own voice suits a founder pitch better than an AI voice.
 
-1. AI keys loading (the top bar says *AI live*), so every AI output is a live model answer.
-2. Run *Crawl now* once, 10 minutes before.
-3. Do the full click path once as a rehearsal, then reload the server (`npm run dev`) so move requests reset.
-4. Windows: `Win + Alt + R` (Xbox Game Bar) records the active window; OBS gives better quality and cursor zoom.
+## 4. Checklist on the day
+
+- [ ] Open https://vektor-ideatecreate.vercel.app and check the top bar says **AI live**
+- [ ] Play the video from your laptop, not from a website, so it does not depend on venue Wi-Fi
+- [ ] Have the live site open in a second tab in case someone asks to see it

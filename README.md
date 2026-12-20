@@ -53,6 +53,7 @@ Keys live only in `.env` on your machine and are read by the server; the browser
 | People / person | Directory, evidence profile, fit with new roles, AI transition plan |
 | Decisions | Build, buy or hybrid per role |
 | Forecast | Live crawl (OpenAlex research, Hacker News, Adzuna postings) plus AI forecast; synthetic mode for patents and funding |
+| Agent workflow | Six agents run one transformation end to end: signal scout, forecaster, capability mapper, roadmap planner, Challenger (rule checks + AI review, sends weak memos back once), communicator (drafts only; a person approves each) |
 | Evidence intake | Notes in, structured evidence out (AI) |
 | AI pipeline | Every AI run with provider, model, latency and tokens |
 | Manager / Employee views | Release requests; own evidence, challenges, interest |
