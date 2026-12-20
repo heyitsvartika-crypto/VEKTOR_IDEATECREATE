@@ -14,10 +14,12 @@ import Agents from './views/Agents.jsx';
 import Manager from './views/Manager.jsx';
 import Employee from './views/Employee.jsx';
 import Pitch from './views/Pitch.jsx';
+import { TourProvider } from './components/Tour.jsx';
 
 export default function App() {
   return (
     <AppProvider>
+      <TourProvider>
       <RTooltip.Provider>
         <Shell>
           <Routes>
@@ -38,6 +40,7 @@ export default function App() {
           </Routes>
         </Shell>
       </RTooltip.Provider>
+      </TourProvider>
     </AppProvider>
   );
 }

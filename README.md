@@ -44,6 +44,18 @@ Every AI step runs on free models, tried in order: Groq (fastest), then Google G
 
 Keys live only in `.env` on your machine and are read by the server; the browser never sees them. `.env` is gitignored. Never paste a key into code, an issue or a chat. The dev server restarts by itself when you save `.env`.
 
+## Guided tour (for investors)
+
+Click **Guided tour** in the top bar, or share the link with `?tour=1` on the end (for example `https://vektor-ideatecreate.vercel.app/?tour=1`), and the tour opens on its own. First-time visitors also see an invitation in the corner.
+
+The tour has 21 steps in 8 chapters. It switches persona and page for you, highlights what to look at, and "Show me" does the click. Each step has three tabs:
+
+- **What's happening**: the story, the user's move, and what they get.
+- **Under the hood**: frontend component, backend endpoint and handler, AI rules and schema, data and guardrails.
+- **Live backend**: every API call the browser makes, as it happens, with the AI provider, model, tokens and time. The agent run shows each agent's time and provider.
+
+Steps live in `src/tour/steps.js` (edit text there); the panel is `src/components/Tour.jsx`; the call recorder is `src/lib/trace.js`.
+
 ## What is in the platform
 
 | Area | What it shows |
